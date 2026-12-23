@@ -22,7 +22,7 @@
     },
     "parole": {
       "type": "number",
-      "default": 40
+      "default": 50
     },
     "eredita": {
       "type": "boolean",

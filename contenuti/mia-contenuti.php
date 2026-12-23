@@ -2,8 +2,8 @@
 /**
  * Plugin Name:       MIA Contenuti
  * Plugin URI:        https://www.milanoinazione.org
- * Description:       Importatore dei contenuti di MIA. Si usa una volta e si elimina.
- * Version:           0.1.0
+ * Description:       Importatore dei contenuti di MIA: si usa da Strumenti → Contenuti MIA, poi si elimina.
+ * Version:           0.4.0
  * Requires at least: 7.1
  * Requires PHP:      8.3
  * Author:            6.14
@@ -17,11 +17,26 @@
 
 defined( 'ABSPATH' ) || exit;
 
-require_once __DIR__ . '/prova.php';
+define( 'MIA_CONTENUTI_DIR', plugin_dir_path( __FILE__ ) );
+
+require_once MIA_CONTENUTI_DIR . 'includes/class-mia-contenuti-libreria.php';
+require_once MIA_CONTENUTI_DIR . 'includes/class-mia-contenuti-importatore.php';
+if ( is_admin() ) {
+	require_once MIA_CONTENUTI_DIR . 'includes/class-mia-contenuti-pagina.php';
+	Mia_Contenuti_Pagina::avvia();
+}
 
 /**
- * Importa i contenuti. Per ora solo quelli di prova: i veri arrivano nella fase 4.
+ * Importa tutto in una volta: lo usa il blueprint dell'anteprima.
+ *
+ * @param string[] $misure Misure delle foto da creare oltre all'originale.
  */
-function mia_contenuti_importa(): void {
-	do_action( 'mia_contenuti_importa' );
+function mia_contenuti_importa( array $misure = array() ): array {
+	// Nell'anteprima le foto hanno solo le misure chieste: così si apre prima. Sul sito vero ci sono tutte.
+	add_filter( 'intermediate_image_sizes', static fn() => $misure );
+	$importatore = new Mia_Contenuti_Importatore( false );
+	do {
+		$stato = $importatore->passo( 0 );
+	} while ( ! $stato['finito'] );
+	return $stato;
 }

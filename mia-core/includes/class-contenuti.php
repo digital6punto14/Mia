@@ -19,12 +19,27 @@ final class Contenuti {
 	public const TIPO        = 'mia_tipo_sostenitore';
 
 	/**
+	 * In italiano i mesi vanno in minuscolo: «12 ottobre 2024».
+	 *
+	 * @param string $data Data già scritta.
+	 */
+	public static function mesi( string $data ): string {
+		global $wp_locale;
+		if ( is_admin() || ! str_starts_with( get_locale(), 'it' ) || ! $wp_locale instanceof \WP_Locale ) {
+			return $data;
+		}
+		$mesi = array_values( $wp_locale->month );
+		return str_replace( $mesi, array_map( 'mb_strtolower', $mesi ), $data );
+	}
+
+	/**
 	 * Aggancia gli hook.
 	 */
 	public static function avvia(): void {
 		add_action( 'init', array( self::class, 'registra' ), 5 );
 		add_filter( 'default_template_types', array( self::class, 'nome_template' ) );
 		add_action( 'pre_get_posts', array( self::class, 'elenchi_completi' ) );
+		add_filter( 'wp_date', array( self::class, 'mesi' ) );
 		add_filter( 'enter_title_here', array( self::class, 'segnaposto_titolo' ), 10, 2 );
 	}
 

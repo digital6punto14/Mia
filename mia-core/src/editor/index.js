@@ -7,8 +7,8 @@ import { registerPlugin } from '@wordpress/plugins';
 import { PluginDocumentSettingPanel, store as editorStore } from '@wordpress/editor';
 import { useEntityProp, store as coreStore } from '@wordpress/core-data';
 import { useSelect } from '@wordpress/data';
-import { InspectorControls, PanelColorSettings, RichTextToolbarButton, useSettings } from '@wordpress/block-editor';
-import { PanelBody, SelectControl, TextControl } from '@wordpress/components';
+import { InspectorControls, MediaUpload, MediaUploadCheck, PanelColorSettings, RichTextToolbarButton, useSettings } from '@wordpress/block-editor';
+import { Button, FocalPointPicker, PanelBody, SelectControl, TextControl } from '@wordpress/components';
 import { __ } from '@wordpress/i18n';
 
 const dati = window.miaEditor || { sito: {}, campi: {}, tipi: {}, animazioni: {} };
@@ -123,6 +123,40 @@ function PannelloPagina() {
 	);
 }
 registerPlugin( 'mia-pagina', { render: PannelloPagina } );
+
+/* ---------- Copertina della pagina ---------- */
+function PannelloCopertina() {
+	const { tipo, template } = useSelect( ( select ) => ( { tipo: select( editorStore ).getCurrentPostType(), template: select( editorStore ).getEditedPostAttribute( 'template' ) } ), [] );
+	const [ meta, setMeta ] = useEntityProp( 'postType', tipo, 'meta' );
+	const [ evidenza ] = useEntityProp( 'postType', tipo, 'featured_media' );
+	const scelta = meta?.mia_copertina || {};
+	const id = scelta.tipo === 'foto' ? scelta.foto : evidenza;
+	const foto = useSelect( ( select ) => ( id ? select( coreStore ).getEntityRecord( 'postType', 'attachment', id )?.source_url : '' ), [ id ] );
+	if ( ! [ 'page', 'post', 'portfolio' ].includes( tipo ) || ! meta || template === 'pagina-libera' ) {
+		return null;
+	}
+	const imposta = ( v ) => setMeta( { ...meta, mia_copertina: senzaVuoti( { ...scelta, ...v } ) || {} } );
+	return (
+		<PluginDocumentSettingPanel name="mia-copertina" title={ __( 'Copertina', 'mia-core' ) }>
+			<SelectControl
+				__next40pxDefaultSize
+				__nextHasNoMarginBottom
+				label={ __( 'Sfondo del titolo', 'mia-core' ) }
+				value={ scelta.tipo || '' }
+				options={ [ { value: '', label: __( 'Immagine in evidenza', 'mia-core' ) }, { value: 'foto', label: __( 'Un’altra foto', 'mia-core' ) }, { value: 'cielo', label: __( 'Cielo di notte, senza foto', 'mia-core' ) } ] }
+				help={ __( 'Con una locandina in evidenza scegli il cielo: il titolo resta leggibile e la locandina si vede negli elenchi.', 'mia-core' ) }
+				onChange={ ( v ) => imposta( { tipo: v } ) }
+			/>
+			{ scelta.tipo === 'foto' && (
+				<MediaUploadCheck>
+					<MediaUpload allowedTypes={ [ 'image' ] } value={ scelta.foto } onSelect={ ( m ) => imposta( { foto: m.id } ) } render={ ( { open } ) => <Button __next40pxDefaultSize variant="secondary" onClick={ open }>{ scelta.foto ? __( 'Cambia foto', 'mia-core' ) : __( 'Scegli foto', 'mia-core' ) }</Button> } />
+				</MediaUploadCheck>
+			) }
+			{ scelta.tipo !== 'cielo' && foto && <FocalPointPicker __nextHasNoMarginBottom label={ __( 'Punto focale', 'mia-core' ) } url={ foto } value={ { x: scelta.x ?? 0.5, y: scelta.y ?? 0.5 } } onChange={ ( { x, y } ) => imposta( { x, y } ) } /> }
+		</PluginDocumentSettingPanel>
+	);
+}
+registerPlugin( 'mia-copertina', { render: PannelloCopertina } );
 
 /* ---------- Parola chiave: è il corsivo, con un pulsante suo ---------- */
 registerFormatType( 'mia/parola-chiave', {

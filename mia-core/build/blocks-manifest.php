@@ -309,7 +309,7 @@ return array(
 			),
 			'parole' => array(
 				'type' => 'number',
-				'default' => 40
+				'default' => 50
 			),
 			'eredita' => array(
 				'type' => 'boolean',
@@ -366,7 +366,7 @@ return array(
 			),
 			'parole' => array(
 				'type' => 'number',
-				'default' => 30
+				'default' => 50
 			)
 		),
 		'supports' => array(

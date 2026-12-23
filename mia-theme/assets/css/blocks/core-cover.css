@@ -1,5 +1,5 @@
 /* Copertina: la foto si apre dalla sagoma della casa. Senza foto resta il cielo con lo skyline. */
-.wp-block-cover.is-style-casa { min-height: 100vh; min-height: 100svh; padding: 150px var(--wp--custom--margine) clamp(30px, 3.6vw, 56px); overflow: hidden; color: var(--wp--preset--color--luna); background: linear-gradient(color-mix(in srgb, var(--wp--preset--color--notte) 36%, var(--wp--preset--color--notte-fonda)), var(--wp--preset--color--notte) 40%, var(--wp--preset--color--notte-chiara)); --mia-fuoco: var(--wp--preset--color--lampione); --mia-chiave: var(--wp--preset--color--lampione); }
+.wp-block-cover.is-style-casa { min-height: 100vh; min-height: 100svh; padding: 180px var(--wp--custom--margine) clamp(30px, 3.6vw, 56px); overflow: hidden; color: var(--wp--preset--color--luna); background: linear-gradient(color-mix(in srgb, var(--wp--preset--color--notte) 36%, var(--wp--preset--color--notte-fonda)), var(--wp--preset--color--notte) 40%, var(--wp--preset--color--notte-chiara)); --mia-fuoco: var(--wp--preset--color--lampione); --mia-chiave: var(--wp--preset--color--lampione); }
 .wp-block-cover.is-style-casa :is(h1, h2) { color: inherit; margin: 0; max-width: 15em; }
 .wp-block-cover.is-style-casa .wp-block-cover__inner-container { width: 100%; }
 .wp-block-cover.is-style-casa .wp-block-cover__inner-container > * + * { margin-block-start: clamp(16px, 2vw, 30px); }
@@ -9,5 +9,5 @@
 .wp-block-cover.is-style-casa:not(:has(> img, > video)) > .wp-block-cover__background { opacity: 1; background: url("../../img/milano.svg") 50% 100% / auto max(22.9vw, 150px) no-repeat !important; }
 /* In basso resta lo spazio per la barra del menu. */
 @media (max-width: 1080px) { .wp-block-cover.is-style-casa:has(> img, > video) { padding-bottom: 110px; } }
-@media (max-width: 860px) { .wp-block-cover.is-style-casa { padding-top: 130px; } .wp-block-cover.is-style-casa:not(:has(> img, > video)) { min-height: 0; } }
+@media (max-width: 860px) { .wp-block-cover.is-style-casa { padding-top: 175px; } .wp-block-cover.is-style-casa:not(:has(> img, > video)) { min-height: 0; } }
 @media (prefers-reduced-motion: reduce) { .wp-block-cover.is-style-casa > img { animation: none; } }

@@ -1,0 +1,1874 @@
+{
+ "media": [
+  {
+   "file": "2012_06_coppola.webp",
+   "origine": "2012/06/coppola.jpg",
+   "alt": "Opuscoli di MIA disposti a ventaglio su un tavolo di vetro",
+   "codice": 7700001
+  },
+  {
+   "file": "2013_07_lamiaterra_logosito.webp",
+   "origine": "2013/07/LaMIAterra_logosito.png",
+   "alt": "La MIA terra: logo del progetto",
+   "codice": 7700002
+  },
+  {
+   "file": "2013_07_foto1-1.webp",
+   "origine": "2013/07/foto1-1.png",
+   "alt": "Un rastrello sulla terra appena lavorata",
+   "codice": 7700003
+  },
+  {
+   "file": "2013_07_foto10.webp",
+   "origine": "2013/07/foto10.png",
+   "alt": "Tre persone zappano la terra dell’orto",
+   "codice": 7700004
+  },
+  {
+   "file": "2013_07_foto11.webp",
+   "origine": "2013/07/foto11.png",
+   "alt": "File di sedano nell’orto",
+   "codice": 7700005
+  },
+  {
+   "file": "2013_07_foto13.webp",
+   "origine": "2013/07/foto13.png",
+   "alt": "Finocchi nell’orto",
+   "codice": 7700006
+  },
+  {
+   "file": "2013_07_foto15.webp",
+   "origine": "2013/07/foto15.png",
+   "alt": "File di lattuga verde e rossa nell’orto",
+   "codice": 7700007
+  },
+  {
+   "file": "2013_07_foto16.webp",
+   "origine": "2013/07/foto16.png",
+   "alt": "Il banco de La MIA terra con il cartellone «Semi di solidarietà»",
+   "codice": 7700008
+  },
+  {
+   "file": "2013_07_foto17.webp",
+   "origine": "2013/07/foto17.png",
+   "alt": "Una cesta di peperoni verdi",
+   "codice": 7700009
+  },
+  {
+   "file": "2013_07_foto18.webp",
+   "origine": "2013/07/foto18.png",
+   "alt": "Una cassetta di zucchine con il fiore",
+   "codice": 7700010
+  },
+  {
+   "file": "2013_07_foto19.webp",
+   "origine": "2013/07/foto19.png",
+   "alt": "Una cesta di patate",
+   "codice": 7700011
+  },
+  {
+   "file": "2013_07_foto2.webp",
+   "origine": "2013/07/foto2.png",
+   "alt": "Semenzai pieni di terra nella serra",
+   "codice": 7700012
+  },
+  {
+   "file": "2013_07_foto20.webp",
+   "origine": "2013/07/foto20.png",
+   "alt": "Una cesta di pomodorini",
+   "codice": 7700013
+  },
+  {
+   "file": "2013_07_foto21.webp",
+   "origine": "2013/07/foto21.png",
+   "alt": "Fagiolini verdi e viola in vendita",
+   "codice": 7700014
+  },
+  {
+   "file": "2013_07_foto22.webp",
+   "origine": "2013/07/foto22.png",
+   "alt": "Una cassetta di cipolle",
+   "codice": 7700015
+  },
+  {
+   "file": "2013_07_foto3.webp",
+   "origine": "2013/07/foto3.png",
+   "alt": "Due persone riempiono di terra i semenzai",
+   "codice": 7700016
+  },
+  {
+   "file": "2013_07_foto4.webp",
+   "origine": "2013/07/foto4.png",
+   "alt": "La serra dell’orto",
+   "codice": 7700017
+  },
+  {
+   "file": "2013_07_foto5.webp",
+   "origine": "2013/07/foto5.png",
+   "alt": "Attrezzi e giacche appesi alla parete del capanno",
+   "codice": 7700018
+  },
+  {
+   "file": "2013_07_foto6.webp",
+   "origine": "2013/07/foto6.png",
+   "alt": "Il sentiero nel bosco vicino all’orto",
+   "codice": 7700019
+  },
+  {
+   "file": "2013_07_foto7.webp",
+   "origine": "2013/07/foto7.png",
+   "alt": "Semi nella terra",
+   "codice": 7700020
+  },
+  {
+   "file": "2013_07_foto8.webp",
+   "origine": "2013/07/foto8.png",
+   "alt": "Sacchi di sementi nel capanno",
+   "codice": 7700021
+  },
+  {
+   "file": "2013_07_foto9.webp",
+   "origine": "2013/07/foto9.png",
+   "alt": "Sacchi e confezioni di sementi",
+   "codice": 7700022
+  },
+  {
+   "file": "2013_08_logo_bpm.webp",
+   "origine": "2013/08/logo_BPM.png",
+   "alt": "Banca Popolare di Milano",
+   "codice": 7700023
+  },
+  {
+   "file": "2013_08_logo_ubibergamo.webp",
+   "origine": "2013/08/logo_UBIBergamo.png",
+   "alt": "UBI Banca Popolare di Bergamo",
+   "codice": 7700024
+  },
+  {
+   "file": "2013_08_logo_arca.webp",
+   "origine": "2013/08/logo_arca.png",
+   "alt": "Progetto Arca",
+   "codice": 7700025
+  },
+  {
+   "file": "2013_08_logo_assessorato.webp",
+   "origine": "2013/08/logo_assessorato.png",
+   "alt": "Comune di Milano, Politiche Sociali e Cultura della Salute",
+   "codice": 7700026
+  },
+  {
+   "file": "2013_08_logo_bancoalimentare.webp",
+   "origine": "2013/08/logo_bancoalimentare.png",
+   "alt": "Banco Alimentare",
+   "codice": 7700027
+  },
+  {
+   "file": "2013_08_logo_bloomberg.webp",
+   "origine": "2013/08/logo_bloomberg.png",
+   "alt": "Bloomberg",
+   "codice": 7700028
+  },
+  {
+   "file": "2013_08_logo_canova.webp",
+   "origine": "2013/08/logo_canova.png",
+   "alt": "Canova Club Milano",
+   "codice": 7700029
+  },
+  {
+   "file": "2013_08_logo_conad.webp",
+   "origine": "2013/08/logo_conad.png",
+   "alt": "Conad",
+   "codice": 7700030
+  },
+  {
+   "file": "2013_08_logo_fimaa.webp",
+   "origine": "2013/08/logo_fimaa.png",
+   "alt": "F.I.M.A.A. Milano Monza Brianza",
+   "codice": 7700031
+  },
+  {
+   "file": "2013_08_logo_marsh.webp",
+   "origine": "2013/08/logo_marsh.png",
+   "alt": "Marsh & McLennan Companies",
+   "codice": 7700032
+  },
+  {
+   "file": "2013_08_logo_quifoundation.webp",
+   "origine": "2013/08/logo_quifoundation.png",
+   "alt": "Qui Foundation",
+   "codice": 7700033
+  },
+  {
+   "file": "2013_08_logo_rotaract.webp",
+   "origine": "2013/08/logo_rotaract.png",
+   "alt": "Rotaract Club Milano PHF",
+   "codice": 7700034
+  },
+  {
+   "file": "2013_08_logo_rotarymilanosudest.webp",
+   "origine": "2013/08/logo_rotarymilanosudest.png",
+   "alt": "Rotary Club Milano Sud Est",
+   "codice": 7700035
+  },
+  {
+   "file": "2013_08_logo_sky.webp",
+   "origine": "2013/08/logo_sky.png",
+   "alt": "Sky",
+   "codice": 7700036
+  },
+  {
+   "file": "2013_08_logo_tucano.webp",
+   "origine": "2013/08/logo_tucano.png",
+   "alt": "Tucano",
+   "codice": 7700037
+  },
+  {
+   "file": "2013_08_logo_unicredit.webp",
+   "origine": "2013/08/logo_unicredit.png",
+   "alt": "UniCredit",
+   "codice": 7700038
+  },
+  {
+   "file": "2013_08_samaja_logo-1.webp",
+   "origine": "2013/08/samaja_logo-1.png",
+   "alt": "Fondazione Isacchi Samaja Onlus",
+   "codice": 7700039
+  },
+  {
+   "file": "2014_07_invito-mia10x15-01-1.webp",
+   "origine": "2014/07/invito-mia10x15-01-1.jpg",
+   "alt": "Invito all’aperitivo solidale al ristorante Lyr, lunedì 7 luglio dalle 19.30",
+   "codice": 7700040
+  },
+  {
+   "file": "2014_08_image-6.webp",
+   "origine": "2014/08/image-6.jpeg",
+   "alt": "Una cesta di fagiolini verdi e viola al mercato",
+   "codice": 7700041
+  },
+  {
+   "file": "2014_09_image001.webp",
+   "origine": "2014/09/image001.jpg",
+   "alt": "Invito all’aperitivo solidale del 23 settembre alla Terrazza di via Palestro",
+   "codice": 7700042
+  },
+  {
+   "file": "2014_10_il_giorno-3_ott_2014.webp",
+   "origine": "2014/10/Il_Giorno-3_ott_2014.png",
+   "alt": "Pagina del quotidiano Il Giorno del 3 ottobre 2014 sulla Notte dei Senza Dimora",
+   "codice": 7700043
+  },
+  {
+   "file": "2014_10_rep-mi-m-08102014.webp",
+   "origine": "2014/10/REP-MI-m-08102014.jpg",
+   "alt": "Pagina di la Repubblica Milano dell’8 ottobre 2014 con gli ortaggi de La MIA terra in vendita da Eataly",
+   "codice": 7700044
+  },
+  {
+   "file": "2014_10_rep-mi-m-08102014_mod.webp",
+   "origine": "2014/10/REP-MI-m-08102014_mod.jpg",
+   "alt": "Gli ortaggi de La MIA terra in vendita da Eataly, con i prezzi",
+   "codice": 7700045
+  },
+  {
+   "file": "2014_10_foto-3.webp",
+   "origine": "2014/10/foto-3.png",
+   "alt": "MIA Night al Nepentha, giovedì 16 ottobre",
+   "codice": 7700046
+  },
+  {
+   "file": "2014_10_raccoltaindumenti_2014_2.webp",
+   "origine": "2014/10/raccoltaindumenti_2014_2.png",
+   "alt": "Raccolta di indumenti invernali, sacchi a pelo e coperte, sabato 25 ottobre dalle 9 alle 18.30 all’Arco della Pace",
+   "codice": 7700047
+  },
+  {
+   "file": "2014_11_invito_3def.webp",
+   "origine": "2014/11/Invito_3DEF.png",
+   "alt": "Invito al Beauty Market di Malena Mazza, giovedì 20 novembre alle 18.30",
+   "codice": 7700048
+  },
+  {
+   "file": "2014_12_lamiatombolata.webp",
+   "origine": "2014/12/lamiatombolata.png",
+   "alt": "Locandina de La MIA Tombolata, mercoledì 10 dicembre al ristorante Bebel’s",
+   "codice": 7700049
+  },
+  {
+   "file": "2014_12_lyr-2.webp",
+   "origine": "2014/12/lyr-2.jpg",
+   "alt": "Invito all’aperitivo solidale del 16 dicembre al ristorante Lyr",
+   "codice": 7700050
+  },
+  {
+   "file": "2014_12_newartcompany-com_.webp",
+   "origine": "2014/12/newartcompany.com_.png",
+   "alt": "Newartcompany.com",
+   "codice": 7700051
+  },
+  {
+   "file": "2014_12_volantino_lyr.webp",
+   "origine": "2014/12/volantino_lyr.png",
+   "alt": "Volantino dell’aperitivo solidale del 16 dicembre in via San Marco 6",
+   "codice": 7700052
+  },
+  {
+   "file": "2015_04_mia_gelato2.webp",
+   "origine": "2015/04/MIA_gelato2.png",
+   "alt": "Il gelato del Cinema Teatro Trieste per La MIA Cena, domenica 26 aprile alle 20.45",
+   "codice": 7700053
+  },
+  {
+   "file": "2015_05_mia_13giugno.webp",
+   "origine": "2015/05/MIA_13giugno.png",
+   "alt": "Locandina della serata solidale del 21 maggio 2015 al ristorante 13 Giugno",
+   "codice": 7700054
+  },
+  {
+   "file": "2015_05_mia_13giugno2.webp",
+   "origine": "2015/05/MIA_13giugno2.png",
+   "alt": "Invito alla serata solidale del 21 maggio 2015 al ristorante 13 Giugno",
+   "codice": 7700055
+  },
+  {
+   "file": "2015_06_senzatetto-volontari-milano-in-azione-559-body-image-1435070618.webp",
+   "origine": "2015/06/senzatetto-volontari-milano-in-azione-559-body-image-1435070618.png",
+   "alt": "Volontari di MIA di spalle attraversano la strada",
+   "codice": 7700056
+  },
+  {
+   "file": "2015_11_mercatino-natale1_mod1.webp",
+   "origine": "2015/11/mercatino-natale1_mod1.png",
+   "alt": "Locandina del mercatino di Natale al Cinema Teatro Trieste, domenica 29 novembre dalle 15.30 alle 18.30",
+   "codice": 7700057
+  },
+  {
+   "file": "2015_11_mercatino_natale_sito.webp",
+   "origine": "2015/11/mercatino_natale_sito.png",
+   "alt": "Il mercatino di Natale al Cinema Teatro Trieste, domenica 29 novembre",
+   "codice": 7700058
+  },
+  {
+   "file": "2015_12_img_1154.webp",
+   "origine": "2015/12/IMG_1154.png",
+   "alt": "Articolo di giornale: «Piazza Affari, duecento clochard al Cenone»",
+   "codice": 7700059
+  },
+  {
+   "file": "2016_04_ideeprogetti_automutuoaiuto4.webp",
+   "origine": "2016/04/ideeprogetti_automutuoaiuto4.png",
+   "alt": "Gruppo di auto-mutuo aiuto alla ricerca del lavoro",
+   "codice": 7700060
+  },
+  {
+   "file": "2016_04_logo_afgp.webp",
+   "origine": "2016/04/logo_afgp.png",
+   "alt": "A.F.G.P. Associazione Formazione Giovanni Piamarta",
+   "codice": 7700061
+  },
+  {
+   "file": "2016_04_logo_amalo.webp",
+   "origine": "2016/04/logo_amalo.png",
+   "alt": "Amalo",
+   "codice": 7700062
+  },
+  {
+   "file": "2016_08_banana_2.webp",
+   "origine": "2016/08/BANANA_2.png",
+   "alt": "Recup: logo con una banana al posto della C",
+   "codice": 7700063
+  },
+  {
+   "file": "2016_08_grigliata_no-lanterne.webp",
+   "origine": "2016/08/Grigliata_no-lanterne.jpg",
+   "alt": "Grigliata all’orto di MIA, sabato 17 settembre alle 12.30",
+   "codice": 7700064
+  },
+  {
+   "file": "2017_03_afp_getty-518452274.webp",
+   "origine": "2017/03/AFP_Getty-518452274.jpg",
+   "alt": "Una persona avvolta in una coperta su una panchina coperta di neve",
+   "codice": 7700065
+  },
+  {
+   "file": "2017_03_una-stella-per-i-senzatetto-tano-simonato_mia-fotovalentinocandiani_milanoplatinum.webp",
+   "origine": "2017/03/Una-stella-per-i-senzatetto-Tano-Simonato_MIA.fotoValentinoCandiani_MilanoPlatinum.jpeg",
+   "alt": "Una volontaria di MIA tra le persone in fila, di notte",
+   "codice": 7700066
+  },
+  {
+   "file": "2017_03_copertina_emergenzafreddo2016.webp",
+   "origine": "2017/03/copertina_emergenzafreddo2016.png",
+   "alt": "Emergenza freddo: i numeri del Centro Aiuto del Comune",
+   "codice": 7700067
+  },
+  {
+   "file": "2017_03_dslabel.webp",
+   "origine": "2017/03/dsLabel.jpeg",
+   "alt": "Letti e coperte in un dormitorio",
+   "codice": 7700068
+  },
+  {
+   "file": "2017_03_grafica_emergenzafreddo2016.webp",
+   "origine": "2017/03/grafica_emergenzafreddo2016.png",
+   "alt": "Emergenza freddo: indirizzo, orari e numeri del Centro Aiuto del Comune",
+   "codice": 7700069
+  },
+  {
+   "file": "2017_04_001.webp",
+   "origine": "2017/04/001.jpg",
+   "alt": "Il rifugio di cartone usato come sedia",
+   "codice": 7700070
+  },
+  {
+   "file": "2017_04_002.webp",
+   "origine": "2017/04/002.jpg",
+   "alt": "Due rifugi di cartone affiancati, usati come sedie",
+   "codice": 7700071
+  },
+  {
+   "file": "2017_04_003.webp",
+   "origine": "2017/04/003.jpg",
+   "alt": "Il rifugio di cartone usato come tavolo",
+   "codice": 7700072
+  },
+  {
+   "file": "2017_04_004.webp",
+   "origine": "2017/04/004.jpg",
+   "alt": "Il rifugio di cartone disteso come un letto",
+   "codice": 7700073
+  },
+  {
+   "file": "2017_04_005.webp",
+   "origine": "2017/04/005.jpg",
+   "alt": "Il rifugio di cartone aperto come una scatola",
+   "codice": 7700074
+  },
+  {
+   "file": "2017_04_006.webp",
+   "origine": "2017/04/006.jpg",
+   "alt": "Il rifugio di cartone chiuso, da portare come una borsa",
+   "codice": 7700075
+  },
+  {
+   "file": "2017_04_01.webp",
+   "origine": "2017/04/01.jpg",
+   "alt": "Il bordo del cartone visto da vicino",
+   "codice": 7700076
+  },
+  {
+   "file": "2017_04_02.webp",
+   "origine": "2017/04/02.jpg",
+   "alt": "Un sacco a pelo dentro il rifugio di cartone",
+   "codice": 7700077
+  },
+  {
+   "file": "2017_04_03.webp",
+   "origine": "2017/04/03.jpg",
+   "alt": "Un volontario di MIA porta in spalla un rifugio di cartone",
+   "codice": 7700078
+  },
+  {
+   "file": "2017_04_04.webp",
+   "origine": "2017/04/04.jpg",
+   "alt": "Una volontaria di MIA seduta accanto a un uomo",
+   "codice": 7700079
+  },
+  {
+   "file": "2017_04_05.webp",
+   "origine": "2017/04/05.jpg",
+   "alt": "Un volontario di MIA seduto accanto a un uomo anziano",
+   "codice": 7700080
+  },
+  {
+   "file": "2017_04_06.webp",
+   "origine": "2017/04/06.jpg",
+   "alt": "Due volontarie abbracciate sorridono",
+   "codice": 7700081
+  },
+  {
+   "file": "2017_04_5x1000_2017_copertinaweb.webp",
+   "origine": "2017/04/5x1000_2017_copertinaweb.png",
+   "alt": "Una mano anziana tiene una penna: «Se avessi un reddito, firmerei anch’io»",
+   "codice": 7700082
+  },
+  {
+   "file": "2017_04_tmbcartoni.webp",
+   "origine": "2017/04/TMBcartoni.jpg",
+   "alt": "The Moving Shelter: logo del progetto",
+   "codice": 7700083
+  },
+  {
+   "file": "2017_06_logo_bendingspoons.webp",
+   "origine": "2017/06/logo_bendingspoons.png",
+   "alt": "Bending Spoons",
+   "codice": 7700084
+  },
+  {
+   "file": "2018_01_mia_milano_in_azione_colore_bianco.webp",
+   "origine": "2018/01/mia_milano_in_azione_colore_bianco.png",
+   "alt": "MIA Milano in Azione: logo su fondo bianco",
+   "codice": 7700085
+  },
+  {
+   "file": "2018_02_fullsizerender-jpg.webp",
+   "origine": "2018/02/FullSizeRender.jpg.jpg",
+   "alt": "Gli scatoloni di The Moving Shelter davanti alla sede di SOS Milano",
+   "codice": 7700086
+  },
+  {
+   "file": "2018_02_mia_milano_in_azione_bianco_rosso.webp",
+   "origine": "2018/02/mia_milano_in_azione_bianco_rosso.png",
+   "alt": "MIA Milano in Azione: logo su fondo rosso",
+   "codice": 7700087
+  },
+  {
+   "file": "2018_03_schermata-2018-03-10-alle-20-22-17.webp",
+   "origine": "2018/03/Schermata-2018-03-10-alle-20.22.17.png",
+   "alt": "Il gilet rosso di un volontario di MIA, visto di spalle",
+   "codice": 7700088
+  },
+  {
+   "file": "2018_03_whatsapp-image-2018-02-28-at-10-29-151.webp",
+   "origine": "2018/03/WhatsApp-Image-2018-02-28-at-10.29.151.jpeg",
+   "alt": "Un volontario intervistato su uno schermo televisivo",
+   "codice": 7700089
+  },
+  {
+   "file": "2018_03_ideeprogetti_corsoristorazione.webp",
+   "origine": "2018/03/ideeprogetti_corsoristorazione.png",
+   "alt": "Corso di formazione professionale nella ristorazione, con il contributo di Banco BPM",
+   "codice": 7700090
+  },
+  {
+   "file": "2018_03_ideeprogetti_formazioneristorazione.webp",
+   "origine": "2018/03/ideeprogetti_formazioneristorazione.png",
+   "alt": "Corso di formazione professionale nella ristorazione per adulti in difficoltà",
+   "codice": 7700091
+  },
+  {
+   "file": "2018_03_infosegnalazioni.webp",
+   "origine": "2018/03/infosegnalazioni.png",
+   "alt": "Quando incontri un senzatetto in difficoltà segnala la sua presenza al Centro Aiuto: 02 88447645",
+   "codice": 7700092
+  },
+  {
+   "file": "2018_12_mia_infosegnalazioni2.webp",
+   "origine": "2018/12/mia_infosegnalazioni2.png",
+   "alt": "Segnala la presenza di un senzatetto in difficoltà alle unità mobili: 02 88447646, attivo 24 ore su 24",
+   "codice": 7700093
+  },
+  {
+   "file": "2019_03_dsc_4352.webp",
+   "origine": "2019/03/DSC_4352.jpg",
+   "alt": "Un volontario di MIA porge un sacchetto a un uomo seduto a terra",
+   "codice": 7700094
+  },
+  {
+   "file": "2019_03_uds_1.webp",
+   "origine": "2019/03/UDS_1.png",
+   "alt": "Il furgone di MIA di notte",
+   "codice": 7700095
+  },
+  {
+   "file": "2019_03_uds_2.webp",
+   "origine": "2019/03/UDS_2.png",
+   "alt": "Persone in fila davanti al furgone di MIA",
+   "codice": 7700096
+  },
+  {
+   "file": "2019_03_uds_3.webp",
+   "origine": "2019/03/UDS_3.png",
+   "alt": "Due volontarie di spalle con il gilet rosso di MIA",
+   "codice": 7700097
+  },
+  {
+   "file": "2019_03_uds_4.webp",
+   "origine": "2019/03/UDS_4.png",
+   "alt": "Una volontaria parla con un uomo seduto sotto i portici",
+   "codice": 7700098
+  },
+  {
+   "file": "2019_03_cinquepermille_1.webp",
+   "origine": "2019/03/cinquepermille_1.png",
+   "alt": "Devolvi il tuo 5×1000 a MIA",
+   "codice": 7700099
+  },
+  {
+   "file": "2019_03_mezzanino_1.webp",
+   "origine": "2019/03/mezzanino_1.png",
+   "alt": "Le brande allestite nel mezzanino della Stazione Centrale",
+   "codice": 7700100
+  },
+  {
+   "file": "2019_03_raccolta_1.webp",
+   "origine": "2019/03/raccolta_1.png",
+   "alt": "Il gazebo della raccolta coperte davanti all’Arco della Pace",
+   "codice": 7700101
+  },
+  {
+   "file": "2019_03_raccolta_2.webp",
+   "origine": "2019/03/raccolta_2.png",
+   "alt": "Due mani si passano un sacchetto al banco della raccolta",
+   "codice": 7700102
+  },
+  {
+   "file": "2019_03_raccolta_3.webp",
+   "origine": "2019/03/raccolta_3.png",
+   "alt": "Due volontarie accolgono chi porta indumenti",
+   "codice": 7700103
+  },
+  {
+   "file": "2019_03_raccolta_4.webp",
+   "origine": "2019/03/raccolta_4.png",
+   "alt": "Un uomo carica le coperte raccolte sul furgone",
+   "codice": 7700104
+  },
+  {
+   "file": "2019_04_20170331_reportage_mia_milano_00001-copia.webp",
+   "origine": "2019/04/20170331_reportage_mia_milano_00001-copia.jpg",
+   "alt": "Due volontarie con il gilet rosso di MIA, di spalle",
+   "codice": 7700105
+  },
+  {
+   "file": "2019_04_20170331_reportage_mia_milano_00023-copia.webp",
+   "origine": "2019/04/20170331_reportage_mia_milano_00023-copia.jpg",
+   "alt": "Una volontaria parla con un uomo seduto a terra sotto i portici",
+   "codice": 7700106
+  },
+  {
+   "file": "2019_04_20170407_reportage_mia_milano_00027-copia.webp",
+   "origine": "2019/04/20170407_reportage_mia_milano_00027-copia.jpg",
+   "alt": "Persone in fila di notte davanti al furgone di MIA",
+   "codice": 7700107
+  },
+  {
+   "file": "2019_04_20170407_reportage_mia_milano_00029.webp",
+   "origine": "2019/04/20170407_reportage_mia_milano_00029.jpg",
+   "alt": "Volontari di MIA accanto all’unità mobile, di notte",
+   "codice": 7700108
+  },
+  {
+   "file": "2019_04_5x1000_2019.webp",
+   "origine": "2019/04/5x1000_2019.png",
+   "alt": "Esempio di firma per il 5×1000 con il codice fiscale 97633910159",
+   "codice": 7700109
+  },
+  {
+   "file": "2019_04_85012ad0-9438-4a7e-a4f0-13228075128f.webp",
+   "origine": "2019/04/85012ad0-9438-4a7e-a4f0-13228075128f.jpg",
+   "alt": "Il materiale raccolto per La Notte dei Senza Dimora",
+   "codice": 7700110
+  },
+  {
+   "file": "2019_04_gettyimages-155404015.webp",
+   "origine": "2019/04/GettyImages-155404015.jpg",
+   "alt": "Un cuoco salta le verdure in padella",
+   "codice": 7700111
+  },
+  {
+   "file": "2019_04_ndr_8948.webp",
+   "origine": "2019/04/NDR_8948.jpg",
+   "alt": "Una volontaria tiene in mano un vestito pulito appeso a una gruccia",
+   "codice": 7700112
+  },
+  {
+   "file": "2019_04_ideeprogetti_cucina.webp",
+   "origine": "2019/04/ideeprogetti_cucina.png",
+   "alt": "Cucina MIA: logo del progetto",
+   "codice": 7700113
+  },
+  {
+   "file": "2019_04_ideeprogetti_rivestimi2.webp",
+   "origine": "2019/04/ideeprogetti_rivestimi2.png",
+   "alt": "Rivestimi: logo del progetto",
+   "codice": 7700114
+  },
+  {
+   "file": "2019_04_ideeprogetti_sostegnouds3.webp",
+   "origine": "2019/04/ideeprogetti_sostegnoUDS3.png",
+   "alt": "Sostegno alle Unità di strada: logo del progetto",
+   "codice": 7700115
+  },
+  {
+   "file": "2019_10_charity_pot_3.webp",
+   "origine": "2019/10/Charity_Pot_3.jpg",
+   "alt": "Barattoli di crema Charity Pot",
+   "codice": 7700116
+  },
+  {
+   "file": "2019_11_dsc0377_mod.webp",
+   "origine": "2019/11/DSC0377_mod.jpg",
+   "alt": "Il coro in concerto sul palco",
+   "codice": 7700117
+  },
+  {
+   "file": "2019_11_mia_concerto_autunno_v4.webp",
+   "origine": "2019/11/mia_concerto_autunno_v4.png",
+   "alt": "Locandina del Concerto d’autunno a sostegno di MIA, sabato 30 novembre 2019 alle 20.30",
+   "codice": 7700118
+  },
+  {
+   "file": "2021_10_logo_bisluxury.webp",
+   "origine": "2021/10/logo_bisluxury.png",
+   "alt": "Bis Luxury",
+   "codice": 7700119
+  },
+  {
+   "file": "2022_09_mia_aperturaquestionario4ter.webp",
+   "origine": "2022/09/MIA_aperturaquestionario4ter.png",
+   "alt": "MIA ha bisogno di te: è ora possibile candidarsi per fare volontariato",
+   "codice": 7700120
+  },
+  {
+   "file": "2024_09_giornataum24_1.webp",
+   "origine": "2024/09/GiornataUM24_1.png",
+   "alt": "Giornata delle Unità Mobili, 28 settembre 2024, via Cenisio 4",
+   "codice": 7700121
+  },
+  {
+   "file": "2024_09_mia_iscrizionenewsletter2.webp",
+   "origine": "2024/09/MIA_iscrizionenewsletter2.png",
+   "alt": "Iscriviti alla nostra nuova newsletter, a cura di Giorgio Fontana",
+   "codice": 7700122
+  },
+  {
+   "file": "2024_10_ib_mia_j23_0039-1-3.webp",
+   "origine": "2024/10/IB_Mia_J23_0039-1-3.jpg",
+   "alt": "I volontari di MIA al banchetto della raccolta",
+   "codice": 7700123
+  },
+  {
+   "file": "2024_10_quadrata_locandina-lndsd_2024.webp",
+   "origine": "2024/10/Quadrata_Locandina-LNDSD_2024.jpg",
+   "alt": "Locandina de La Notte dei Senza Dimora, 12 ottobre 2024, piazza Sant’Eustorgio",
+   "codice": 7700124
+  },
+  {
+   "file": "2025_11_mia_emergenzacoperte2.webp",
+   "origine": "2025/11/MIA_emergenzacoperte2.png",
+   "alt": "Emergenza coperte: aiutaci donando una coperta di lana",
+   "codice": 7700125
+  },
+  {
+   "file": "2025_11_coperta_bolzano_misto_lana_2.webp",
+   "origine": "2025/11/coperta_bolzano_misto_lana_2.jpg",
+   "alt": "Una coperta di lana piegata",
+   "codice": 7700126
+  },
+  {
+   "file": "video-moving-shelter.webp",
+   "origine": "video-moving-shelter.jpg",
+   "alt": "Di notte, un volontario di MIA con il gilet rosso porta in spalla un rifugio di cartone",
+   "codice": 7700127
+  },
+  {
+   "file": "2017_04_5x1000_2017_A4.pdf",
+   "origine": "2017/04/5x1000_2017_A4.pdf",
+   "alt": "",
+   "codice": 7700128
+  },
+  {
+   "file": "2016_07_progetto-recup.pdf",
+   "origine": "2016/07/progetto-recup.pdf",
+   "alt": "",
+   "codice": 7700129
+  },
+  {
+   "file": "2016_07_Progetto-MIA-Avviso-ricerca-collaboratori-e-modulo-candidatura.pdf",
+   "origine": "2016/07/Progetto-MIA-Avviso-ricerca-collaboratori-e-modulo-candidatura.pdf",
+   "alt": "",
+   "codice": 7700130
+  },
+  {
+   "file": "2024_01_MIA-Atto-costitutivo.pdf",
+   "origine": "2024/01/MIA-Atto-costitutivo.pdf",
+   "alt": "",
+   "codice": 7700131
+  },
+  {
+   "file": "2024_01_MIA-Statuto-2022.pdf",
+   "origine": "2024/01/MIA-Statuto-2022.pdf",
+   "alt": "",
+   "codice": 7700132
+  },
+  {
+   "file": "2018_03_Progetto-formazione-nella-ristorazione.pdf",
+   "origine": "2018/03/Progetto-formazione-nella-ristorazione.pdf",
+   "alt": "",
+   "codice": 7700133
+  },
+  {
+   "file": "2014_10_foto-3_0.webp",
+   "origine": "2014/10/foto-3_0.png",
+   "alt": "Locandina della MIA Night al Nepentha, giovedì 16 ottobre",
+   "codice": 7700134
+  }
+ ],
+ "contenuti": [
+  {
+   "chiave": "home",
+   "tipo": "page",
+   "slug": "home",
+   "titolo": "Home"
+  },
+  {
+   "chiave": "notizie",
+   "tipo": "page",
+   "slug": "notizie",
+   "titolo": "Stampa & eventi",
+   "vuota": true
+  },
+  {
+   "chiave": "post-go-coppola",
+   "tipo": "post",
+   "slug": "go-coppola",
+   "titolo": "GO COPPOLA!",
+   "data": "2013-06-20 21:07:08",
+   "riassunto": "",
+   "evidenza": 7700001,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news",
+    "eventi"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "portfolio-lamiaterra",
+   "tipo": "portfolio",
+   "slug": "lamiaterra",
+   "titolo": "La MIA terra",
+   "data": "2013-07-30 11:06:05",
+   "riassunto": "La MIA terra è stato il primo progetto di reinserimento sociale e lavorativo promosso da MIA: un orto biologico a Bollate (Mi) su un terreno agricolo di 13.000 metri quadri.",
+   "evidenza": 7700002,
+   "copertina": {
+    "tipo": "foto",
+    "foto": 7700004
+   },
+   "codice": 7710007,
+   "ordine": 6,
+   "campi": {
+    "gt_project_date": "Marzo 2014",
+    "gt_client_name": "Progetto MIA Srl"
+   }
+  },
+  {
+   "chiave": "post-mostra-fotografica-malena-mazza",
+   "tipo": "post",
+   "slug": "mostra-fotografica-malena-mazza",
+   "titolo": "Mostra fotografica Malena Mazza",
+   "data": "2013-07-30 17:56:41",
+   "riassunto": "",
+   "evidenza": 0,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "page-amici",
+   "tipo": "page",
+   "slug": "amici",
+   "titolo": "Amici",
+   "data": "2013-08-01 08:51:07",
+   "riassunto": "",
+   "evidenza": 7700106,
+   "copertina": {}
+  },
+  {
+   "chiave": "post-aperitivo-solidale-al-restaurant-lyr",
+   "tipo": "post",
+   "slug": "aperitivo-solidale-al-restaurant-lyr",
+   "titolo": "Aperitivo solidale al Restaurant Lyr",
+   "data": "2014-07-02 23:08:05",
+   "riassunto": "",
+   "evidenza": 7700040,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-prodottimia-eataly",
+   "tipo": "post",
+   "slug": "prodottimia-eataly",
+   "titolo": "I prodotti MIA incontrano Eataly!",
+   "data": "2014-08-25 23:34:21",
+   "riassunto": "",
+   "evidenza": 7700041,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-mia_la_terrazza_palestro",
+   "tipo": "post",
+   "slug": "mia_la_terrazza_palestro",
+   "titolo": "MIA torna alla Terrazza!",
+   "data": "2014-09-19 10:42:11",
+   "riassunto": "",
+   "evidenza": 7700042,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-mia-nottesenzadimora-14-2",
+   "tipo": "post",
+   "slug": "mia-nottesenzadimora-14-2",
+   "titolo": "MIA torna a La notte dei senza dimora",
+   "data": "2014-10-09 15:18:18",
+   "riassunto": "",
+   "evidenza": 7700043,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-lamiaterra_repubblica08102014",
+   "tipo": "post",
+   "slug": "lamiaterra_repubblica08102014",
+   "titolo": "La MIA terra su Repubblica Milano",
+   "data": "2014-10-09 15:19:52",
+   "riassunto": "",
+   "evidenza": 7700045,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-mia-night-al-nepentha",
+   "tipo": "post",
+   "slug": "mia-night-al-nepentha",
+   "titolo": "MIA Night al Nepentha",
+   "data": "2014-10-16 15:57:34",
+   "riassunto": "",
+   "evidenza": 7700046,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-raccolta-comunale-di-indumenti-e-coperte-2014",
+   "tipo": "post",
+   "slug": "raccolta-comunale-di-indumenti-e-coperte-2014",
+   "titolo": "Raccolta comunale di indumenti e coperte 2014",
+   "data": "2014-10-23 15:00:07",
+   "riassunto": "",
+   "evidenza": 7700047,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-beauty-market-malena-mazza-per-mia",
+   "tipo": "post",
+   "slug": "beauty-market-malena-mazza-per-mia",
+   "titolo": "BEAUTY MARKET, Malena Mazza per MIA",
+   "data": "2014-11-17 15:12:46",
+   "riassunto": "",
+   "evidenza": 7700048,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-452",
+   "tipo": "post",
+   "slug": "452",
+   "titolo": "Regala un'opera solidale con NewArtCompany!",
+   "data": "2014-12-01 13:56:22",
+   "riassunto": "",
+   "evidenza": 7700051,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-la-mia-tombolata",
+   "tipo": "post",
+   "slug": "la-mia-tombolata",
+   "titolo": "La MIA tombolata!",
+   "data": "2014-12-03 19:29:34",
+   "riassunto": "",
+   "evidenza": 7700049,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-aperitivo-solidale-al-restaurant-lyr-2",
+   "tipo": "post",
+   "slug": "aperitivo-solidale-al-restaurant-lyr-2",
+   "titolo": "Aperitivo solidale al Restaurant Lyr – Christmas edition",
+   "data": "2014-12-11 10:54:33",
+   "riassunto": "",
+   "evidenza": 7700052,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-la-mia-cena-di-natale",
+   "tipo": "post",
+   "slug": "la-mia-cena-di-natale",
+   "titolo": "La MIA cena di Natale!",
+   "data": "2014-12-19 17:25:01",
+   "riassunto": "",
+   "evidenza": 0,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "page-organi-e-documenti",
+   "tipo": "page",
+   "slug": "organi-e-documenti",
+   "titolo": "Organi e documenti",
+   "data": "2014-12-31 11:03:02",
+   "riassunto": "",
+   "evidenza": 7700106,
+   "copertina": {}
+  },
+  {
+   "chiave": "post-gelato-solidale-piazza-affari",
+   "tipo": "post",
+   "slug": "gelato-solidale-piazza-affari",
+   "titolo": "Un gelato solidale in Piazza Affari",
+   "data": "2015-04-17 13:25:39",
+   "riassunto": "",
+   "evidenza": 7700053,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-aperitivosolidale-13giugno",
+   "tipo": "post",
+   "slug": "aperitivosolidale-13giugno",
+   "titolo": "Aperitivo solidale al “13 giugno”",
+   "data": "2015-05-20 09:43:52",
+   "riassunto": "",
+   "evidenza": 7700055,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-vice-italia",
+   "tipo": "post",
+   "slug": "vice-italia",
+   "titolo": "Come vivono i senzatetto | VICE Italia",
+   "data": "2015-06-26 23:43:58",
+   "riassunto": "",
+   "evidenza": 7700056,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-mercatino-natale-mia",
+   "tipo": "post",
+   "slug": "mercatino-natale-mia",
+   "titolo": "Mercatino di Natale di MIA",
+   "data": "2015-11-25 12:45:38",
+   "riassunto": "",
+   "evidenza": 7700058,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-lamiacenadinatale2015",
+   "tipo": "post",
+   "slug": "lamiacenadinatale2015",
+   "titolo": "La MIA cena di Natale!",
+   "data": "2015-12-19 13:18:05",
+   "riassunto": "",
+   "evidenza": 0,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "portfolio-gruppoama",
+   "tipo": "portfolio",
+   "slug": "gruppoama",
+   "titolo": "Gruppo AMA al lavoro",
+   "data": "2016-04-25 15:19:15",
+   "riassunto": "Il Centro Aiuto della Stazione Centrale (C.A.S.C.), ufficio del Comune di Milano che si occupa degli adulti in difficoltà, e il Settore Bibliotecario Milanese hanno coinvolto MIA in un progetto innovativo e ambizioso.",
+   "evidenza": 7700060,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "codice": 7710006,
+   "ordine": 5,
+   "campi": {
+    "gt_project_date": "Gennaio 2016",
+    "gt_client_name": "Centro Aiuto - Comune di Milano, Settore bibliotecario Milanese, AMALO"
+   }
+  },
+  {
+   "chiave": "post-705-2",
+   "tipo": "post",
+   "slug": "705-2",
+   "titolo": "MIA incontra RECUP",
+   "data": "2016-07-15 10:59:14",
+   "riassunto": "",
+   "evidenza": 7700063,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-progetto-mia-avviso-di-ricerca-collaboratori",
+   "tipo": "post",
+   "slug": "progetto-mia-avviso-di-ricerca-collaboratori",
+   "titolo": "PROGETTO MIA – Avviso di ricerca collaboratori",
+   "data": "2016-07-31 10:52:00",
+   "riassunto": "",
+   "evidenza": 0,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-grigliataorto",
+   "tipo": "post",
+   "slug": "grigliataorto",
+   "titolo": "Grigliata all'orto di MIA",
+   "data": "2016-08-31 11:00:27",
+   "riassunto": "",
+   "evidenza": 7700064,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-pianofreddo2016",
+   "tipo": "post",
+   "slug": "pianofreddo2016",
+   "titolo": "15 novembre: riparte il piano freddo",
+   "data": "2016-11-14 19:34:04",
+   "riassunto": "",
+   "evidenza": 7700068,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-cenanatale2016",
+   "tipo": "post",
+   "slug": "cenanatale2016",
+   "titolo": "Cena di Natale 2016",
+   "data": "2016-12-20 22:55:27",
+   "riassunto": "",
+   "evidenza": 7700066,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-allertafreddo",
+   "tipo": "post",
+   "slug": "allertafreddo",
+   "titolo": "Allerta freddo",
+   "data": "2017-01-05 23:15:04",
+   "riassunto": "",
+   "evidenza": 7700065,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "portfolio-the-shelter-box",
+   "tipo": "portfolio",
+   "slug": "the-shelter-box",
+   "titolo": "The Moving Shelter",
+   "data": "2017-04-03 22:31:56",
+   "riassunto": "Quando l'inverno finisce, l'emergenza continua. A Milano vivono circa 3.000 persone senza dimora: i censimenti sono difficili e quindi è un dato indicativo, ma sicuramente rende l'idea della gravità della situazione.",
+   "evidenza": 7700083,
+   "copertina": {
+    "tipo": "foto",
+    "foto": 7700078
+   },
+   "codice": 7710001,
+   "ordine": 0,
+   "campi": {
+    "gt_project_date": "Aprile 2017",
+    "gt_client_name": ""
+   }
+  },
+  {
+   "chiave": "post-5x1000_2017",
+   "tipo": "post",
+   "slug": "5x1000_2017",
+   "titolo": "5×1000: le tasse solidali!",
+   "data": "2017-04-19 20:30:25",
+   "riassunto": "",
+   "evidenza": 7700082,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-assemblea06052017",
+   "tipo": "post",
+   "slug": "assemblea06052017",
+   "titolo": "MIA cambia il Presidente e due Consiglieri",
+   "data": "2017-05-24 07:30:49",
+   "riassunto": "",
+   "evidenza": 7700085,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-unacosachiara",
+   "tipo": "post",
+   "slug": "unacosachiara",
+   "titolo": "Vogliamo dire una cosa chiara",
+   "data": "2018-01-16 01:10:26",
+   "riassunto": "",
+   "evidenza": 7700085,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-allertafreddo_gennaio2018",
+   "tipo": "post",
+   "slug": "allertafreddo_gennaio2018",
+   "titolo": "Allerta freddo",
+   "data": "2018-02-24 18:17:02",
+   "riassunto": "",
+   "evidenza": 7700087,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-ospitata_skytg24",
+   "tipo": "post",
+   "slug": "ospitata_skytg24",
+   "titolo": "MIA Onlus a SkyTG24",
+   "data": "2018-02-28 19:19:20",
+   "riassunto": "",
+   "evidenza": 7700089,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-movingshelter_sosmilano",
+   "tipo": "post",
+   "slug": "movingshelter_sosmilano",
+   "titolo": "The Moving Shelter per SOS Milano",
+   "data": "2018-03-08 18:00:20",
+   "riassunto": "",
+   "evidenza": 7700086,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-reportage_masterx",
+   "tipo": "post",
+   "slug": "reportage_masterx",
+   "titolo": "La città non lascia soli i senzatetto",
+   "data": "2018-03-10 20:50:22",
+   "riassunto": "",
+   "evidenza": 7700088,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "portfolio-formazioneristorazione",
+   "tipo": "portfolio",
+   "slug": "formazioneristorazione",
+   "titolo": "Corso formativo nella ristorazione",
+   "data": "2018-03-16 04:34:20",
+   "riassunto": "Nel mese di marzo 2018 è partito il primo corso di formazione professionale in ambito ristorativo promosso da MIA, con l'obiettivo di offrire un'opportunità di rimettersi in gioco alle persone attualmente ancora inserite in percorsi di tipo assistenziale.",
+   "evidenza": 7700091,
+   "copertina": {
+    "tipo": "foto",
+    "foto": 7700111
+   },
+   "codice": 7710005,
+   "ordine": 4,
+   "campi": {
+    "gt_project_date": "Marzo 2018",
+    "gt_client_name": "Luana De Girardi, Luca Fregoni"
+   }
+  },
+  {
+   "chiave": "page-informativa-sulla-privacy-web",
+   "tipo": "page",
+   "slug": "informativa-sulla-privacy-web",
+   "titolo": "Informativa sulla privacy web",
+   "data": "2018-05-09 20:51:48",
+   "riassunto": "",
+   "evidenza": 0,
+   "copertina": {}
+  },
+  {
+   "chiave": "post-lavitadiunsenzatetto",
+   "tipo": "post",
+   "slug": "lavitadiunsenzatetto",
+   "titolo": "“La vita di un senzatetto”, progetto fotografico",
+   "data": "2018-09-10 20:00:05",
+   "riassunto": "",
+   "evidenza": 7700094,
+   "copertina": {
+    "x": 0.5,
+    "y": 0.2
+   },
+   "categorie": [
+    "eventi",
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-miadurantelefeste",
+   "tipo": "post",
+   "slug": "miadurantelefeste",
+   "titolo": "MIA non si ferma neanche durante le feste",
+   "data": "2018-12-23 22:10:24",
+   "riassunto": "In vista delle festività natalizie, una nostra volontaria – Alessandra – è stata intervistata da Vanity Fair per spiegare qual è il ruolo dei volontari nei confronti dei senza dimora in inverno, quando oltre al disagio abituale si aggiunge il freddo.",
+   "evidenza": 7700108,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-lanotteafalacosagiusta2019",
+   "tipo": "post",
+   "slug": "lanotteafalacosagiusta2019",
+   "titolo": "La Notte dei Senza Dimora torna a Fa’ la cosa giusta!",
+   "data": "2019-02-20 14:30:23",
+   "riassunto": "La Notte dei Senza Dimora (e MIA Onlus) torna a Fa' la costa giusta!, la fiera del consumo critico e degli stili di vita sostenibili. L’evento di quest’anno si svolgerà dall’8 al 10 marzo alla fieramilanocity (accesso dal Gate 4).",
+   "evidenza": 7700110,
+   "copertina": {},
+   "categorie": [
+    "eventi",
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-5x1000",
+   "tipo": "post",
+   "slug": "5x1000",
+   "titolo": "Devolvi il tuo 5×1000 a MIA Onlus",
+   "data": "2019-04-16 09:14:48",
+   "riassunto": "",
+   "evidenza": 7700082,
+   "copertina": {},
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "portfolio-rivestimi",
+   "tipo": "portfolio",
+   "slug": "rivestimi",
+   "titolo": "Rivestimi: un guardaroba itinerante",
+   "data": "2019-04-18 03:21:34",
+   "riassunto": "Il progetto “Rivestimi” vuole offrire alle persone senza dimora un servizio “guardaroba itinerante” attraverso il quale poter ricevere direttamente sulla strada gli indumenti di cui hanno un bisogno immediato.",
+   "evidenza": 7700114,
+   "copertina": {
+    "tipo": "foto",
+    "foto": 7700112
+   },
+   "codice": 7710002,
+   "ordine": 1,
+   "campi": {
+    "gt_project_date": "",
+    "gt_client_name": ""
+   }
+  },
+  {
+   "chiave": "portfolio-sostegnouds",
+   "tipo": "portfolio",
+   "slug": "sostegnouds",
+   "titolo": "Sostegno alle Unità di strada",
+   "data": "2019-04-18 03:25:34",
+   "riassunto": "L'Unità di strada è il servizio con cui i nostri volontari percorrono le strade cittadine distribuendo aiuti a chi è rimasto senza una casa.",
+   "evidenza": 7700115,
+   "copertina": {
+    "tipo": "foto",
+    "foto": 7700107
+   },
+   "codice": 7710004,
+   "ordine": 3,
+   "campi": {
+    "gt_project_date": "2012 - Oggi",
+    "gt_client_name": ""
+   }
+  },
+  {
+   "chiave": "portfolio-cucina-mia",
+   "tipo": "portfolio",
+   "slug": "cucina-mia",
+   "titolo": "Cucina MIA, la cucina solidale",
+   "data": "2019-04-22 20:50:59",
+   "riassunto": "Con l'Unità di strada raggiungiamo chi vive per strada nei luoghi dove si appresta a passare la notte per consegnare generi di prima necessità o “salvavita”, ma soprattutto per dialogare e costruire con loro una relazione di fiducia.",
+   "evidenza": 7700113,
+   "copertina": {
+    "tipo": "foto",
+    "foto": 7700111
+   },
+   "codice": 7710003,
+   "ordine": 2,
+   "campi": {
+    "gt_project_date": "",
+    "gt_client_name": ""
+   }
+  },
+  {
+   "chiave": "page-chiusura-candidature",
+   "tipo": "page",
+   "slug": "chiusura-candidature",
+   "titolo": "Chiusura candidature",
+   "data": "2019-06-23 11:43:39",
+   "riassunto": "",
+   "evidenza": 7700094,
+   "copertina": {
+    "tipo": "cielo"
+   }
+  },
+  {
+   "chiave": "page-grazie",
+   "tipo": "page",
+   "slug": "grazie",
+   "titolo": "Grazie",
+   "data": "2019-06-23 20:03:00",
+   "riassunto": "",
+   "evidenza": 7700105,
+   "copertina": {}
+  },
+  {
+   "chiave": "post-charitypot2019",
+   "tipo": "post",
+   "slug": "charitypot2019",
+   "titolo": "La crema Charity Pot di Lush per aiutare i senzatetto milanesi",
+   "data": "2019-10-09 14:18:54",
+   "riassunto": "",
+   "evidenza": 7700116,
+   "copertina": {},
+   "categorie": [
+    "eventi",
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "page-privacyselezionevolontari",
+   "tipo": "page",
+   "slug": "privacyselezionevolontari",
+   "titolo": "Informativa per il trattamento dei dati personali nell’attività di selezione dei volontari",
+   "data": "2019-10-23 14:58:33",
+   "riassunto": "",
+   "evidenza": 7700085,
+   "copertina": {
+    "tipo": "cielo"
+   }
+  },
+  {
+   "chiave": "page-privacyweb",
+   "tipo": "page",
+   "slug": "privacyweb",
+   "titolo": "Informativa per il trattamento dei dati personali nella navigazione del sito",
+   "data": "2019-10-23 16:38:20",
+   "riassunto": "",
+   "evidenza": 7700085,
+   "copertina": {
+    "tipo": "cielo"
+   }
+  },
+  {
+   "chiave": "post-concertogospel2019",
+   "tipo": "post",
+   "slug": "concertogospel2019",
+   "titolo": "Un concerto gospel per sostenere MIA e i senzatetto milanesi",
+   "data": "2019-11-14 08:30:37",
+   "riassunto": "",
+   "evidenza": 7700117,
+   "copertina": {},
+   "categorie": [
+    "news",
+    "eventi"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-pianofreddo2019",
+   "tipo": "post",
+   "slug": "pianofreddo2019",
+   "titolo": "Da oggi inizia il Piano Freddo del Comune di Milano",
+   "data": "2019-11-18 13:40:52",
+   "riassunto": "Oggi per tante realtà del Terzo Settore milanese è una data importante, quella in cui prende avvio il potenziamento dei servizi rivolti alle persone senza dimora per far fronte al periodo più freddo.",
+   "evidenza": 7700093,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-newsletter_2024",
+   "tipo": "post",
+   "slug": "newsletter_2024",
+   "titolo": "Ri-parte la newsletter di MIA! 📮",
+   "data": "2024-09-24 15:33:51",
+   "riassunto": "Sarà un'occasione per restare aggiornati sulle attività e le iniziative della nostra Associazione, ma anche per approfondire temi e riflessioni sulla povertà estrema e sulla grave emarginazione.",
+   "evidenza": 7700122,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-giornata_um_2024",
+   "tipo": "post",
+   "slug": "giornata_um_2024",
+   "titolo": "Arriva la Giornata delle UM 2024",
+   "data": "2024-09-25 15:29:32",
+   "riassunto": "Sabato 28 settembre dalle 9 alle 17 saremo in Via Cenisio 4 alla Giornata delle Unità Mobili 2024, importante momento di confronto annuale tra Comune di Milano, operatori sociali e cittadinanza.",
+   "evidenza": 7700121,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news",
+    "eventi"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-lanotte24",
+   "tipo": "post",
+   "slug": "lanotte24",
+   "titolo": "Sta per tornare La Notte dei Senza Dimora!",
+   "data": "2024-10-10 10:20:00",
+   "riassunto": "Sabato 12 ottobre 2024 dalle 16 torna in Piazza Sant'Eustorgio La Notte dei Senza Dimora, evento che unisce persone con e senza casa in una serata di festa e sensibilizzazione sul tema della povertà.",
+   "evidenza": 7700124,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news",
+    "eventi"
+   ],
+   "tag": [
+    "lanottedeisenzadimora"
+   ]
+  },
+  {
+   "chiave": "post-emergenzacoperte2025",
+   "tipo": "post",
+   "slug": "emergenzacoperte2025",
+   "titolo": "Emergenza coperte! ⚠️",
+   "data": "2025-11-17 20:06:11",
+   "riassunto": "Siamo purtroppo in carenza di coperte e nei prossimi giorni è previsto un forte abbassamento delle temperature, fino a 10 gradi: chiediamo quindi a tutti i nostri amici e sostenitori di aiutarci nel reperimento di questo bene.",
+   "evidenza": 7700125,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  },
+  {
+   "chiave": "post-aperturacandidature_autunno2026",
+   "tipo": "post",
+   "slug": "aperturacandidature_autunno2026",
+   "titolo": "MIA ha bisogno di te!",
+   "data": "2026-11-06 10:00:36",
+   "riassunto": "È di nuovo possibile candidarsi a socio volontario di MIA. Candidarsi per diventare volontario è semplice, basta compilare il nostro Questionario conoscitivo e poi seguire le istruzioni che si riceveranno.",
+   "evidenza": 7700120,
+   "copertina": {
+    "tipo": "cielo"
+   },
+   "categorie": [
+    "news"
+   ],
+   "tag": []
+  }
+ ],
+ "sostenitori": [
+  {
+   "nome": "Sky",
+   "sito": "http://www.sky.it/",
+   "logo": 7700036,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Rotary Club Milano Sud Est",
+   "sito": "http://www.rotarymilanosudest.it/index.php?",
+   "logo": 7700035,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Rotaract Club Milano PHF",
+   "sito": "http://1968.rotaractmilano.it/",
+   "logo": 7700034,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Canova Club Milano",
+   "sito": "http://www.canovaclubmilano.it/",
+   "logo": 7700029,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "UniCredit",
+   "sito": "https://www.unicreditgroup.eu/it.html",
+   "logo": 7700038,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Banca Popolare di Milano",
+   "sito": "http://www.bpm.it/it-com.html",
+   "logo": 7700023,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "UBI Banca Popolare di Bergamo",
+   "sito": "https://www.ubibanca.com/bpb",
+   "logo": 7700024,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "F.I.M.A.A. Milano Monza Brianza",
+   "sito": "http://www.fimaamilano.it/",
+   "logo": 7700031,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Bending Spoons",
+   "sito": "http://bendingspoons.com/",
+   "logo": 7700084,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Marsh & McLennan Companies",
+   "sito": "http://italy.marsh.com/",
+   "logo": 7700032,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Bloomberg",
+   "sito": "http://www.bloomberg.com/europe",
+   "logo": 7700028,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Tucano",
+   "sito": "http://www.tucano.com/it/",
+   "logo": 7700037,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Conad",
+   "sito": "http://www.conad.it/conad/home.html",
+   "logo": 7700030,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Bis Luxury",
+   "sito": "",
+   "logo": 7700119,
+   "tipo": "sostenitori",
+   "home": true
+  },
+  {
+   "nome": "Comune di Milano, Politiche Sociali e Cultura della Salute",
+   "sito": "http://www.comune.milano.it/wps/portal/ist/it",
+   "logo": 7700026,
+   "tipo": "partner",
+   "home": false
+  },
+  {
+   "nome": "Progetto Arca",
+   "sito": "https://www.progettoarca.org/",
+   "logo": 7700025,
+   "tipo": "partner",
+   "home": false
+  },
+  {
+   "nome": "Fondazione Isacchi Samaja Onlus",
+   "sito": "http://www.fondazioneisacchisamaja.it/",
+   "logo": 7700039,
+   "tipo": "partner",
+   "home": false
+  },
+  {
+   "nome": "Banco Alimentare",
+   "sito": "http://www.bancoalimentare.it/it",
+   "logo": 7700027,
+   "tipo": "partner",
+   "home": false
+  },
+  {
+   "nome": "Qui Foundation",
+   "sito": "http://www.quifoundation.it/",
+   "logo": 7700033,
+   "tipo": "partner",
+   "home": false
+  },
+  {
+   "nome": "A.F.G.P. Associazione Formazione Giovanni Piamarta",
+   "sito": "http://www.afgp.it/",
+   "logo": 7700061,
+   "tipo": "partner",
+   "home": false
+  },
+  {
+   "nome": "Amalo",
+   "sito": "http://www.amalo.it/",
+   "logo": 7700062,
+   "tipo": "partner",
+   "home": false
+  }
+ ],
+ "tipi": {
+  "sostenitori": {
+   "nome": "Sostenitori",
+   "codice": 7720001
+  },
+  "partner": {
+   "nome": "Partner",
+   "codice": 7720002
+  }
+ }
+}
