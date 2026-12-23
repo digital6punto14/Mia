@@ -1,0 +1,12 @@
+.wp-block-button { flex: none; }
+.wp-block-button__link { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; box-sizing: border-box; white-space: nowrap; transition: background-color .25s, color .25s, border-color .25s, filter .2s; }
+.wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--wp--preset--color--luna); border-color: var(--wp--preset--color--luna); color: var(--wp--preset--color--notte); }
+.is-style-schema-alba .wp-block-button.is-style-outline > .wp-block-button__link:hover { background: var(--wp--preset--color--notte); border-color: var(--wp--preset--color--notte); color: var(--wp--preset--color--luna); }
+.wp-block-button.is-style-notte > .wp-block-button__link:hover { background: #2a376b; color: var(--wp--preset--color--luna); }
+.wp-block-button.is-style-lampione > .wp-block-button__link:hover { background: #ffdca6; color: var(--wp--preset--color--notte); }
+/* Dona: un pezzo di cartone. */
+.wp-block-button.is-style-cartone > .wp-block-button__link { min-height: 48px; padding-block: 0; border: 0; border-radius: 0; font-size: 1.15rem; line-height: 1; background: #c1925c url("../../img/cartone.webp") 30% 40% / 420px; clip-path: var(--mia-taglio-pulsante); }
+.wp-block-button.is-style-cartone > .wp-block-button__link:hover { color: var(--wp--preset--color--inchiostro); background: #c1925c url("../../img/cartone.webp") 30% 40% / 420px; filter: brightness(1.14); }
+.wp-block-button.is-style-cartone > .wp-block-button__link:focus-visible { outline-color: var(--wp--preset--color--inchiostro); outline-offset: -5px; }
+.wp-block-button.is-style-collegamento > .wp-block-button__link { min-height: 0; padding-block: 8px; border-color: transparent; text-underline-offset: .25em; }
+.wp-block-button.is-style-collegamento > .wp-block-button__link:hover { background: none; color: inherit; text-decoration-thickness: 3px; }

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Cartello di cartone",
+  "slug": "cartello",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "color": {
+      "text": "var:preset|color|inchiostro"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var:preset|color|inchiostro"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+/* Fascio del lampione, dietro la sezione che lo chiede. */
+.wp-block-group.is-style-schema-notte.mia-fascio { position: relative; overflow: hidden; }
+.mia-fascio > * { position: relative; }
+.mia-fascio::before { content: ""; position: absolute; inset: -10% -10% -20%; pointer-events: none; background: conic-gradient(from 192deg at 88% 0, transparent 0, rgb(255 201 120 / .24) 15deg, rgb(255 201 120 / .3) 24deg, transparent 42deg); filter: blur(26px); -webkit-mask: linear-gradient(#000, transparent 92%); mask: linear-gradient(#000, transparent 92%); }
+/* Cartello: il cartone sta su uno strato dietro, così l'ombra segue il taglio. */
+.wp-block-group.is-style-cartello { position: relative; z-index: 0; padding: 58px clamp(22px, 2.6vw, 42px) 34px; filter: drop-shadow(0 24px 24px rgb(18 25 54 / .3)); rotate: 1.6deg; }
+.wp-block-group.is-style-cartello::before { content: ""; position: absolute; z-index: -1; inset: 0; clip-path: var(--mia-taglio);
+  background: radial-gradient(circle at 28px 26px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), radial-gradient(circle at calc(100% - 28px) 26px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), #c1925c url("../../img/cartone.webp") center / 520px; }
+.wp-block-group.is-style-cartello h3 { font-weight: 900; }
+/* 404: il cartello si è staccato da un lato. */
+.wp-block-group.is-style-cartello-storto { --c: clamp(210px, 25vw, 380px); --f: clamp(110px, 14vw, 190px); position: absolute; top: 0; right: clamp(30px, 9vw, 150px); width: var(--c); margin: 0; }
+.wp-block-group.is-style-cartello-storto::before { content: ""; position: absolute; left: 9%; top: 0; height: var(--f); border-left: 2px solid #e9dcc6; }
+.wp-block-group.is-style-cartello-storto > * { position: absolute; z-index: 0; left: 0; top: calc(var(--f) - 16px); width: 100%; box-sizing: border-box; margin: 0; padding: 20% 8% 13%; text-align: center; font-size: calc(var(--c) * .43); font-weight: 900; line-height: .8; letter-spacing: -.04em; transform-origin: 9% 0; rotate: 24deg; animation: mia-pende 5s ease-in-out infinite alternate; filter: drop-shadow(0 22px 22px rgb(0 0 0 / .42)); }
+.wp-block-group.is-style-cartello-storto > *::before { content: ""; position: absolute; z-index: -1; inset: 0; clip-path: var(--mia-taglio); background: radial-gradient(circle at 9% 20px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), radial-gradient(circle at 91% 20px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), #c1925c url("../../img/cartone.webp") center / 520px; }
+.wp-block-group.is-style-cartello-storto > *::after { content: ""; position: absolute; right: calc(9% - 46px); top: 14px; width: 50px; height: 100px; rotate: -24deg; transform-origin: 12% 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 120'%3E%3Cpath d='M8 4C2 40 34 52 26 84S40 112 52 116' fill='none' stroke='%23e9dcc6' stroke-width='2'/%3E%3C/svg%3E") 0 0 / contain no-repeat; }
+@keyframes mia-pende { from { rotate: 21deg; } to { rotate: 27deg; } }
+@media (max-width: 860px) { .wp-block-group.is-style-cartello-storto { --c: 200px; --f: 106px; right: auto; left: 38vw; } }
+@media (prefers-reduced-motion: reduce) { .wp-block-group.is-style-cartello-storto > * { animation: none; } }
+/* Righe degli elenchi: tutta la riga porta al contenuto. */
+.wp-block-group:is(.is-style-riga, .is-style-riga-grande) { position: relative; display: grid; border-top: 1px solid var(--mia-linea); }
+.wp-block-group:is(.is-style-riga, .is-style-riga-grande) > * { margin: 0; }
+:is(.is-style-riga, .is-style-riga-grande) .wp-block-post-title a::after { content: ""; position: absolute; inset: 0; }
+:is(.is-style-riga, .is-style-riga-grande) .wp-block-post-title a:focus-visible { outline: 0; }
+.wp-block-group:is(.is-style-riga, .is-style-riga-grande):has(a:focus-visible) { outline: 3px solid var(--mia-fuoco); outline-offset: 2px; }
+.wp-block-group.is-style-riga { grid-template-columns: minmax(0, 1fr) clamp(96px, 11vw, 170px); gap: 4px 24px; align-items: center; padding: 14px 0; }
+.is-style-riga .wp-block-post-title { font-size: clamp(1.35rem, 2.3vw, 2.3rem); line-height: 1.1; letter-spacing: -.02em; }
+.is-style-riga:hover .wp-block-post-title { color: var(--mia-chiave); }
+.wp-block-group.is-style-riga > :only-child { grid-column: 1 / -1; }
+.is-style-riga .wp-block-post-featured-image img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; clip-path: polygon(50% 0, 100% 0, 100% 100%, 0 100%, 0 0); transition: clip-path .5s var(--wp--custom--curva); }
+.is-style-riga:hover .wp-block-post-featured-image img { clip-path: polygon(50% 0, 86% 34%, 86% 100%, 14% 100%, 14% 34%); }
+.wp-block-group.is-style-riga-grande { grid-template-columns: clamp(150px, 19vw, 290px) minmax(0, 1fr); gap: 20px clamp(20px, 3vw, 50px); padding: 24px 0; }
+.is-style-riga-grande .wp-block-post-featured-image img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.is-style-riga-grande > .wp-block-group > * { margin: 0; }
+.is-style-riga-grande .wp-block-post-title { margin: 8px 0 12px; max-width: 18em; }
+.is-style-riga-grande .wp-block-post-excerpt { max-width: 40em; }
+.is-style-riga-grande .wp-block-post-excerpt__excerpt { margin: 0; }
+.is-style-riga-grande:hover .wp-block-post-title a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.wp-block-group.is-style-riga-grande > :only-child { grid-column: 1 / -1; }
+@media (max-width: 860px) { .wp-block-group.is-style-riga-grande { grid-template-columns: minmax(0, 1fr); } .is-style-riga-grande .wp-block-post-featured-image img { max-width: 260px; } }
+/* I blocchi dentro una sezione seguono il suo margine, senza aggiungerne un altro. */
+section.wp-block-group > .wp-block-group.has-global-padding { padding-right: 0; padding-left: 0; }
+/* Pagina 404 */
+main.wp-block-group.mia-persa { position: relative; display: grid; align-items: end; min-height: 72vh; min-height: 72svh; padding: 150px 0 clamp(10px, 2vw, 30px); overflow-x: clip; box-sizing: border-box; }
+.mia-persa > .wp-block-group:not(.is-style-cartello-storto) { position: relative; z-index: 1; }
+.mia-persa .wp-block-buttons { column-gap: 28px; margin-top: clamp(20px, 2.4vw, 34px); }
+@media (max-width: 860px) { main.wp-block-group.mia-persa { padding-top: 350px; } }

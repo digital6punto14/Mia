@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"title": "Copertina dalla casa",
+	"slug": "casa",
+	"blockTypes": [
+		"core/cover"
+	],
+	"styles": {
+		"color": {}
+	}
+}

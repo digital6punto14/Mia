@@ -30,6 +30,8 @@
         "blogname": "MIA Milano in Azione ODV",
         "blogdescription": "Accanto a chi è senza dimora",
         "timezone_string": "Europe/Rome",
+        "date_format": "j F Y",
+        "time_format": "H:i",
         "permalink_structure": "/%postname%/"
       }
     },

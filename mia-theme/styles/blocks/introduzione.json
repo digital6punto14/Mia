@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Introduzione",
+  "slug": "introduzione",
+  "blockTypes": [
+    "core/paragraph"
+  ],
+  "styles": {
+    "typography": {
+      "fontSize": "var:preset|font-size|introduzione",
+      "lineHeight": "1.12",
+      "letterSpacing": "-0.022em"
+    }
+  }
+}

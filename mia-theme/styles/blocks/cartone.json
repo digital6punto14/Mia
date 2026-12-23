@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Cartone",
+  "slug": "cartone",
+  "blockTypes": [
+    "core/button"
+  ],
+  "styles": {
+    "color": {
+      "background": "transparent",
+      "text": "var:preset|color|inchiostro"
+    },
+    "typography": {
+      "fontWeight": "900",
+      "letterSpacing": "-0.02em"
+    }
+  }
+}

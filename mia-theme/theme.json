@@ -1,14 +1,35 @@
 {
-  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
   "version": 3,
+  "title": "MIA",
   "settings": {
     "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "viewport": {
+      "mobile": "600px",
+      "tablet": "860px"
+    },
     "layout": {
-      "contentSize": "720px",
-      "wideSize": "1400px"
+      "contentSize": "44rem",
+      "wideSize": "100%"
+    },
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true
+    },
+    "border": {
+      "radiusSizes": [
+        {
+          "slug": "pulsante",
+          "name": "Pulsante",
+          "size": "3px"
+        }
+      ]
     },
     "color": {
       "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
       "palette": [
         {
           "slug": "notte",
@@ -49,15 +70,123 @@
           "slug": "cartone",
           "name": "Cartone",
           "color": "#c1925c"
+        },
+        {
+          "slug": "rifugio",
+          "name": "Rifugio",
+          "color": "#1a110a"
+        },
+        {
+          "slug": "bianco",
+          "name": "Bianco",
+          "color": "#ffffff"
+        },
+        {
+          "slug": "notte-fonda",
+          "name": "Notte fonda",
+          "color": "#090d20"
+        },
+        {
+          "slug": "notte-spenta",
+          "name": "Notte spenta",
+          "color": "#6673a8"
+        },
+        {
+          "slug": "rosso-scuro",
+          "name": "Rosso scuro",
+          "color": "#a82420"
+        }
+      ],
+      "gradients": [
+        {
+          "slug": "cielo",
+          "name": "Cielo di notte",
+          "gradient": "linear-gradient(180deg,#0c1229 0%,#121936 45%,#1d274f 100%)"
+        },
+        {
+          "slug": "cielo-basso",
+          "name": "Cielo verso la città",
+          "gradient": "linear-gradient(180deg,#121936 0%,#1d274f 100%)"
+        },
+        {
+          "slug": "alba-notte",
+          "name": "Dalla città al cielo",
+          "gradient": "linear-gradient(180deg,#1d274f 0%,#121936 60%)"
+        },
+        {
+          "slug": "velo-copertina",
+          "name": "Velo copertina",
+          "gradient": "linear-gradient(180deg,rgba(12,18,41,0.82) 0%,rgba(12,18,41,0.1) 26%,rgba(12,18,41,0.1) 40%,rgba(12,18,41,0.88) 100%)"
+        },
+        {
+          "slug": "velo-apertura",
+          "name": "Velo apertura",
+          "gradient": "linear-gradient(0deg,rgba(12,16,36,0.86) 0%,rgba(12,16,36,0.3) 48%,rgba(12,16,36,0.12) 70%,rgba(12,16,36,0.5) 100%)"
+        }
+      ]
+    },
+    "shadow": {
+      "defaultPresets": false,
+      "presets": [
+        {
+          "slug": "appeso",
+          "name": "Appeso",
+          "shadow": "0 22px 22px rgba(0,0,0,0.42)"
+        }
+      ]
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "rem",
+        "em",
+        "%",
+        "vw",
+        "svh"
+      ],
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "slug": "minima",
+          "name": "Minima",
+          "size": "8px"
+        },
+        {
+          "slug": "piccola",
+          "name": "Piccola",
+          "size": "16px"
+        },
+        {
+          "slug": "media",
+          "name": "Media",
+          "size": "28px"
+        },
+        {
+          "slug": "grande",
+          "name": "Grande",
+          "size": "48px"
+        },
+        {
+          "slug": "molto-grande",
+          "name": "Molto grande",
+          "size": "80px"
+        },
+        {
+          "slug": "sezione",
+          "name": "Sezione",
+          "size": "clamp(90px,13vw,200px)"
         }
       ]
     },
     "typography": {
+      "defaultFontSizes": false,
+      "fluid": false,
+      "customFontSize": true,
       "fontFamilies": [
         {
           "slug": "apfel",
           "name": "Apfel Grotezk",
-          "fontFamily": "\"Apfel Grotezk\", system-ui, sans-serif",
+          "fontFamily": "'Apfel Grotezk', system-ui, sans-serif",
           "fontFace": [
             {
               "fontFamily": "Apfel Grotezk",
@@ -97,21 +226,228 @@
             }
           ]
         }
+      ],
+      "fontSizes": [
+        {
+          "slug": "testo",
+          "name": "Testo",
+          "size": "clamp(1.05rem,1.15vw,1.2rem)"
+        },
+        {
+          "slug": "medio",
+          "name": "Testo medio",
+          "size": "clamp(1.35rem,1.9vw,1.85rem)"
+        },
+        {
+          "slug": "introduzione",
+          "name": "Introduzione",
+          "size": "clamp(1.55rem,3.1vw,3.3rem)"
+        },
+        {
+          "slug": "titolo-piccolo",
+          "name": "Titolo piccolo",
+          "size": "clamp(1.6rem,2.5vw,2.5rem)"
+        },
+        {
+          "slug": "titolo-medio",
+          "name": "Titolo medio",
+          "size": "clamp(1.9rem,3.6vw,3.8rem)"
+        },
+        {
+          "slug": "racconto",
+          "name": "Racconto",
+          "size": "clamp(1.8rem,4.3vw,4.6rem)"
+        },
+        {
+          "slug": "titolo-grande",
+          "name": "Titolo grande",
+          "size": "clamp(2.7rem,7.6vw,7.6rem)"
+        },
+        {
+          "slug": "copertina-media",
+          "name": "Copertina media",
+          "size": "clamp(2.4rem,6.3vw,7rem)"
+        },
+        {
+          "slug": "copertina",
+          "name": "Copertina",
+          "size": "clamp(2.9rem,9.4vw,10.5rem)"
+        },
+        {
+          "slug": "copertina-grande",
+          "name": "Copertina grande",
+          "size": "clamp(3.3rem,14vw,16rem)"
+        }
       ]
+    },
+    "custom": {
+      "curva": "cubic-bezier(.2,.8,.2,1)",
+      "molla": "cubic-bezier(.3,2.2,.5,.8)",
+      "margine": "clamp(20px,3.2vw,52px)"
     }
   },
   "styles": {
     "color": {
-      "background": "var(--wp--preset--color--notte)",
-      "text": "var(--wp--preset--color--luna)"
+      "background": "var:preset|color|notte",
+      "text": "var:preset|color|luna"
+    },
+    "spacing": {
+      "blockGap": "1.1em",
+      "padding": {
+        "top": "0px",
+        "bottom": "0px",
+        "left": "var(--wp--custom--margine)",
+        "right": "var(--wp--custom--margine)"
+      }
     },
     "typography": {
-      "fontFamily": "var(--wp--preset--font-family--apfel)"
+      "fontFamily": "var:preset|font-family|apfel",
+      "fontSize": "var:preset|font-size|testo",
+      "fontWeight": "400",
+      "lineHeight": "1.5"
     },
     "elements": {
+      "h1": {
+        "typography": {
+          "fontSize": "var:preset|font-size|copertina",
+          "fontWeight": "400",
+          "lineHeight": ".92",
+          "letterSpacing": "-0.045em"
+        }
+      },
+      "h2": {
+        "typography": {
+          "fontSize": "var:preset|font-size|titolo-grande",
+          "fontWeight": "400",
+          "lineHeight": ".98",
+          "letterSpacing": "-0.035em"
+        }
+      },
+      "h3": {
+        "typography": {
+          "fontSize": "var:preset|font-size|titolo-piccolo",
+          "fontWeight": "400",
+          "lineHeight": "1.08",
+          "letterSpacing": "-0.02em"
+        }
+      },
+      "h4": {
+        "typography": {
+          "fontSize": "var:preset|font-size|medio",
+          "fontWeight": "400",
+          "lineHeight": "1.12",
+          "letterSpacing": "-0.02em"
+        }
+      },
       "link": {
         "color": {
           "text": "inherit"
+        },
+        "typography": {
+          "textDecoration": "underline"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|rosso",
+          "text": "var:preset|color|bianco"
+        },
+        "border": {
+          "radius": "3px",
+          "width": "1.5px",
+          "style": "solid",
+          "color": "transparent"
+        },
+        "spacing": {
+          "padding": {
+            "top": "13px",
+            "bottom": "13px",
+            "left": "26px",
+            "right": "26px"
+          }
+        },
+        "typography": {
+          "fontSize": "inherit",
+          "fontWeight": "500",
+          "lineHeight": "1.35",
+          "textDecoration": "none"
+        },
+        ":hover": {
+          "color": {
+            "background": "var:preset|color|rosso-scuro",
+            "text": "var:preset|color|bianco"
+          }
+        }
+      },
+      "caption": {
+        "typography": {
+          "fontSize": "1rem"
+        }
+      }
+    },
+    "blocks": {
+      "core/buttons": {
+        "spacing": {
+          "blockGap": "10px"
+        }
+      },
+      "core/columns": {
+        "spacing": {
+          "blockGap": {
+            "top": "30px",
+            "left": "clamp(24px,5vw,90px)"
+          }
+        }
+      },
+      "core/list": {
+        "spacing": {
+          "padding": {
+            "left": "1.2em"
+          }
+        }
+      },
+      "core/post-title": {
+        "elements": {
+          "link": {
+            "typography": {
+              "textDecoration": "none"
+            }
+          }
+        }
+      },
+      "core/navigation": {
+        "typography": {
+          "fontSize": "1rem"
+        },
+        "elements": {
+          "link": {
+            "typography": {
+              "textDecoration": "none"
+            }
+          }
+        }
+      },
+      "core/button": {
+        "variations": {
+          "outline": {
+            "color": {
+              "background": "transparent",
+              "text": "currentColor"
+            },
+            "border": {
+              "color": "currentColor",
+              "width": "1.5px",
+              "style": "solid"
+            },
+            "spacing": {
+              "padding": {
+                "top": "13px",
+                "bottom": "13px",
+                "left": "26px",
+                "right": "26px"
+              }
+            }
+          }
         }
       }
     }
@@ -126,6 +462,15 @@
       "name": "footer",
       "title": "Piè di pagina",
       "area": "footer"
+    }
+  ],
+  "customTemplates": [
+    {
+      "name": "pagina-libera",
+      "title": "Pagina libera, senza copertina",
+      "postTypes": [
+        "page"
+      ]
     }
   ]
 }

@@ -1,0 +1,10 @@
+@media (max-width: 860px) { .wp-block-columns:not(.is-not-stacked-on-mobile) { flex-wrap: wrap !important; } .wp-block-columns:not(.is-not-stacked-on-mobile) > .wp-block-column { flex-basis: 100% !important; } }
+@media (min-width: 861px) { .wp-block-columns.is-style-titolo-a-lato > .wp-block-column:first-child > .wp-block-heading:only-child { position: sticky; top: 110px; } }
+.wp-block-columns.is-style-titolo-a-lato > .wp-block-column:last-child:not(:first-child) { max-width: 44rem; font-size: clamp(1.08rem, 1.3vw, 1.35rem); }
+.wp-block-columns.is-style-titolo-a-lato > .wp-block-column:last-child:not(:first-child) :is(h2, h3) { font-size: clamp(1.5rem, 2.3vw, 2.2rem); line-height: 1.12; letter-spacing: -.02em; }
+.wp-block-columns.mia-appese { position: relative; }
+.mia-appese > .wp-block-column { position: relative; }
+.mia-appese > .wp-block-column > .is-style-cartellino { position: absolute; z-index: 1; right: 7%; top: -14px; margin: 0; }
+@media (min-width: 861px) { .mia-appese > .wp-block-column + .wp-block-column { margin-top: clamp(0px, 11vw, 180px); } }
+.mia-appese h3 a { text-decoration: none; }
+.mia-appese > .wp-block-column:hover h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }

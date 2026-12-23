@@ -1,0 +1,2 @@
+.wp-block-post-featured-image.is-style-foto-casa img { width: 100%; height: auto; aspect-ratio: 1 / 1.08; object-fit: cover; clip-path: var(--mia-casa); transition: clip-path .7s var(--wp--custom--curva); }
+.wp-block-post-featured-image.is-style-foto-casa:hover img, li:hover > .wp-block-post-featured-image.is-style-foto-casa img { clip-path: var(--mia-casa-aperta); }

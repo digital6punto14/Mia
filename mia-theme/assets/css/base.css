@@ -1,0 +1,29 @@
+/* Base del tema: variabili condivise, focus, movimento ridotto. Il resto è in theme.json e nei CSS per blocco. */
+:root {
+  --mia-taglio: polygon(.6% 1.5%, 22% 0, 51% 1.2%, 78% .2%, 99.4% 1.6%, 100% 34%, 99.2% 67%, 99.8% 98.6%, 71% 99.4%, 44% 98.4%, 18% 100%, 0 98.8%, .7% 60%, 0 30%);
+  --mia-taglio-pulsante: polygon(1% 5%, 48% 0, 99% 4%, 100% 52%, 98.5% 97%, 53% 100%, 0 96%, 1.4% 47%);
+  --mia-casa: polygon(50% 0, 100% 28%, 100% 100%, 0 100%, 0 28%);
+  --mia-casa-aperta: polygon(50% 0, 100% 0, 100% 100%, 0 100%, 0 0);
+  --mia-linea: rgb(241 243 250 / .28);
+  --mia-fuoco: var(--wp--preset--color--lampione);
+  --mia-chiave: var(--wp--preset--color--lampione);
+}
+/* Ogni schema porta con sé linee, focus e colore in evidenza. */
+.is-style-schema-notte, .is-style-schema-rifugio { --mia-linea: rgb(241 243 250 / .28); --mia-fuoco: var(--wp--preset--color--lampione); --mia-chiave: var(--wp--preset--color--lampione); }
+.is-style-schema-alba { --mia-linea: rgb(18 25 54 / .3); --mia-fuoco: var(--wp--preset--color--rosso); --mia-chiave: var(--wp--preset--color--rosso); }
+.is-style-schema-cartone, .is-style-cartello { --mia-linea: rgb(43 26 12 / .4); --mia-fuoco: var(--wp--preset--color--inchiostro); --mia-chiave: var(--wp--preset--color--inchiostro); }
+html { scroll-behavior: smooth; background: var(--wp--preset--color--notte); }
+body { overflow-x: clip; -webkit-font-smoothing: antialiased; }
+/* La testata sta sopra la prima sezione; le sezioni si toccano. */
+.wp-site-blocks > * + *, main.wp-block-group > * + *, main > .wp-block-post-content > * + .alignfull, .wp-block-post-content > .alignfull + *, .wp-block-post-content > .alignfull + .alignfull { margin-block-start: 0; }
+:where(h1, h2, h3, h4) { text-wrap: balance; overflow-wrap: break-word; }
+:where(p, li) { text-wrap: pretty; }
+:is(h1, h2, h3, h4) em { font-style: normal; color: var(--mia-evidenza, var(--mia-chiave)); }
+a { text-decoration-thickness: 1px; text-underline-offset: .2em; }
+:is(p, li, address) a:hover { text-decoration-thickness: 3px; }
+:is(a, button, summary, input, select, textarea, [tabindex]):focus-visible { outline: 3px solid var(--mia-fuoco); outline-offset: 4px; }
+.skip-link.screen-reader-text:focus { z-index: 2000; background: var(--wp--preset--color--luna); color: var(--wp--preset--color--notte); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Parole che si accendono",
+  "slug": "si-accende",
+  "blockTypes": [
+    "core/paragraph"
+  ],
+  "styles": {
+    "typography": {
+      "fontSize": "var:preset|font-size|racconto",
+      "lineHeight": "1.08",
+      "letterSpacing": "-0.03em"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+/* Striscia: si scorre in orizzontale. */
+.wp-block-gallery.has-nested-images.is-style-striscia { flex-wrap: nowrap; gap: 14px; margin-inline: calc(var(--wp--custom--margine) * -1); padding: 0 var(--wp--custom--margine) 14px; overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: var(--wp--custom--margine); scrollbar-color: var(--mia-chiave) transparent; }
+.wp-block-gallery.has-nested-images.is-style-striscia figure.wp-block-image:not(#individual-image) { flex: none; width: min(78vw, 620px); scroll-snap-align: start; }
+.wp-block-gallery.has-nested-images.is-style-striscia figure.wp-block-image:not(#individual-image) img { height: auto; }
+/* Mosaico: foto di larghezza diversa. */
+.wp-block-gallery.has-nested-images.is-style-mosaico { gap: clamp(8px, 1vw, 14px); }
+.wp-block-gallery.has-nested-images.is-style-mosaico figure.wp-block-image:not(#individual-image) { flex: 1 1 29%; width: auto; height: clamp(200px, 25vw, 420px); margin: 0; overflow: hidden; }
+.wp-block-gallery.has-nested-images.is-style-mosaico figure.wp-block-image:not(#individual-image):nth-child(5n+1) { flex-basis: 52%; }
+.wp-block-gallery.has-nested-images.is-style-mosaico figure.wp-block-image:not(#individual-image):nth-child(5n+2) { flex-basis: 34%; }
+.wp-block-gallery.is-style-mosaico figure img { transition: scale .9s var(--wp--custom--curva); }
+.wp-block-gallery.is-style-mosaico figure:hover img { scale: 1.04; }
+@media (max-width: 860px) {
+  .wp-block-gallery.has-nested-images.is-style-mosaico figure.wp-block-image:not(#individual-image):nth-child(n) { flex: 1 1 44%; height: 40vw; }
+  .wp-block-gallery.has-nested-images.is-style-mosaico figure.wp-block-image:not(#individual-image):nth-child(5n+1) { flex-basis: 100%; height: 56vw; }
+}

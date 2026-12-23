@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Cartello staccato (404)",
+  "slug": "cartello-storto",
+  "blockTypes": [
+    "core/group"
+  ],
+  "styles": {
+    "color": {
+      "text": "var:preset|color|inchiostro"
+    }
+  }
+}

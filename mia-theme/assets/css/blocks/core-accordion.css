@@ -1,0 +1,12 @@
+.wp-block-accordion-item { border-top: 1px solid var(--mia-linea); }
+.wp-block-accordion-item:last-child { border-bottom: 1px solid var(--mia-linea); }
+.wp-block-accordion > .wp-block-accordion-item { margin-block: 0; }
+.wp-block-accordion-heading { margin: 0; font-size: clamp(1.7rem, 3.3vw, 3.3rem); line-height: 1.05; letter-spacing: -.025em; }
+.wp-block-accordion-heading__toggle { display: flex; align-items: center; justify-content: space-between; gap: 20px; width: 100%; padding: 24px 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; text-decoration: none; cursor: pointer; }
+.wp-block-accordion-heading__toggle:hover, .wp-block-accordion-item.is-open .wp-block-accordion-heading__toggle { color: var(--mia-chiave); }
+.wp-block-accordion-heading__toggle:hover .wp-block-accordion-heading__toggle-title { text-decoration: none; }
+/* Al posto del «+», la lampadina che si accende. */
+.wp-block-accordion-heading__toggle-icon { flex: none; width: 18px; height: 18px; box-sizing: border-box; border: 1.5px solid currentColor; border-radius: 50%; font-size: 0; transition: .4s; }
+.wp-block-accordion-item.is-open .wp-block-accordion-heading__toggle-icon { transform: none; background: var(--mia-chiave); box-shadow: 0 0 26px 7px rgb(255 201 120 / .5); }
+.is-style-schema-alba .wp-block-accordion-item.is-open .wp-block-accordion-heading__toggle-icon { box-shadow: none; }
+.wp-block-accordion-panel { max-width: 36em; padding-bottom: 32px; }

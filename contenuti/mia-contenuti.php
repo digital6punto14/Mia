@@ -17,8 +17,10 @@
 
 defined( 'ABSPATH' ) || exit;
 
+require_once __DIR__ . '/prova.php';
+
 /**
- * Importa i contenuti. Per ora non crea nulla: i contenuti arrivano nella fase 4.
+ * Importa i contenuti. Per ora solo quelli di prova: i veri arrivano nella fase 4.
  */
 function mia_contenuti_importa(): void {
 	do_action( 'mia_contenuti_importa' );

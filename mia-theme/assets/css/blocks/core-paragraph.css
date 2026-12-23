@@ -1,0 +1,9 @@
+.is-style-si-accende { max-width: 21em; }
+.is-style-si-accende .mia-parola { color: var(--wp--preset--color--notte-spenta); transition: color .7s; }
+.is-style-si-accende .mia-parola.accesa { color: #fff3dd; }
+/* Cartellino appeso allo spago. */
+p.is-style-cartellino { position: relative; z-index: 0; width: max-content; max-width: 100%; box-sizing: border-box; padding: 86px 26px 20px; font-size: clamp(1.7rem, 2.5vw, 2.5rem); text-align: center; transform-origin: 50% 0; filter: drop-shadow(0 10px 12px rgb(8 10 25 / .38)); transition: rotate .9s var(--wp--custom--molla); }
+p.is-style-cartellino::before { content: ""; position: absolute; z-index: -1; inset: 50px 0 0; clip-path: var(--mia-taglio); background: radial-gradient(circle at 50% 18px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), #c1925c url("../../img/cartone.webp") center / 520px; }
+p.is-style-cartellino::after { content: ""; position: absolute; left: calc(50% - 17px); top: 0; width: 34px; height: 66px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 90' preserveAspectRatio='none'%3E%3Cpath d='M30 90C24 60 44 40 26 0' fill='none' stroke='%237b5a35' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }
+.wp-block-image + p.is-style-cartellino, .wp-block-cover p.is-style-cartellino { margin: 0; }
+:has(> p.is-style-cartellino):hover > p.is-style-cartellino { rotate: 7deg; }

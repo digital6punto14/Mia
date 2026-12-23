@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Alba",
+  "slug": "schema-alba",
+  "blockTypes": [
+    "core/group",
+    "core/columns",
+    "core/cover"
+  ],
+  "styles": {
+    "color": {
+      "background": "var:preset|color|alba",
+      "text": "var:preset|color|notte"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var:preset|color|notte"
+        }
+      }
+    }
+  }
+}

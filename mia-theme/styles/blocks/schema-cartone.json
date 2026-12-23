@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Cartone",
+  "slug": "schema-cartone",
+  "blockTypes": [
+    "core/group",
+    "core/columns",
+    "core/cover"
+  ],
+  "styles": {
+    "color": {
+      "background": "var:preset|color|cartone",
+      "text": "var:preset|color|inchiostro"
+    },
+    "elements": {
+      "heading": {
+        "color": {
+          "text": "var:preset|color|inchiostro"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "var:preset|color|inchiostro",
+          "text": "#f3d9b4"
+        },
+        ":hover": {
+          "color": {
+            "background": "var:preset|color|notte",
+            "text": "var:preset|color|luna"
+          }
+        }
+      }
+    }
+  }
+}

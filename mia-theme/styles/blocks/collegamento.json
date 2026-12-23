@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "title": "Collegamento",
+  "slug": "collegamento",
+  "blockTypes": [
+    "core/button"
+  ],
+  "styles": {
+    "color": {
+      "background": "transparent",
+      "text": "currentColor"
+    },
+    "spacing": {
+      "padding": {
+        "left": "0px",
+        "right": "0px"
+      }
+    },
+    "typography": {
+      "textDecoration": "underline",
+      "fontWeight": "400"
+    }
+  }
+}

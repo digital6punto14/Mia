@@ -1,0 +1,4 @@
+.wp-block-post-navigation-link { display: block; }
+.wp-block-post-navigation-link .post-navigation-link__label { display: block; font-size: var(--wp--preset--font-size--testo); line-height: 1.5; letter-spacing: 0; }
+.wp-block-post-navigation-link a { text-decoration: none; }
+.wp-block-post-navigation-link a:hover { color: var(--mia-chiave); }
