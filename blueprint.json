@@ -1,0 +1,193 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "MIA Milano in Azione — tema a blocchi",
+    "author": "6.14",
+    "description": "Anteprima del sito MIA: tema mia-theme, plugin mia-core e contenuti."
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true,
+    "intl": true
+  },
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "setSiteLanguage",
+      "language": "it_IT"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "MIA Milano in Azione ODV",
+        "blogdescription": "Accanto a chi è senza dimora",
+        "timezone_string": "Europe/Rome",
+        "permalink_structure": "/%postname%/"
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "advanced-custom-fields"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "wordpress-seo"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "acf-content-analysis-for-yoast-seo"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "duplicate-post"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "svg-support"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "cookie-notice"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "mailchimp-for-wp"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "jetpack"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "updraftplus"
+      },
+      "options": {
+        "activate": true
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/digital6punto14/Mia",
+        "ref": "sviluppo",
+        "refType": "branch",
+        "path": "mia-core"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "mia-core"
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/digital6punto14/Mia",
+        "ref": "sviluppo",
+        "refType": "branch",
+        "path": "mia-theme"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "mia-theme"
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/digital6punto14/Mia",
+        "ref": "sviluppo",
+        "refType": "branch",
+        "path": "contenuti"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "mia-contenuti"
+      },
+      "ifAlreadyInstalled": "skip"
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php'; require_once ABSPATH . 'wp-admin/includes/update.php'; require_once ABSPATH . 'wp-admin/includes/file.php'; wp_set_current_user( 1 ); try { wp_update_plugins(); $t = wp_get_translation_updates(); if ( $t ) { ( new Language_Pack_Upgrader( new Automatic_Upgrader_Skin() ) )->bulk_upgrade( $t ); } } catch ( Throwable $e ) { error_log( $e->getMessage() ); }"
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; require_once ABSPATH . 'wp-admin/includes/plugin.php'; require_once ABSPATH . 'wp-admin/includes/file.php'; delete_plugins( array_values( array_filter( array( 'akismet/akismet.php', 'hello.php' ), static fn( $p ) => file_exists( WP_PLUGIN_DIR . '/' . $p ) ) ) );"
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php require '/wordpress/wp-load.php'; wp_set_current_user( 1 ); if ( function_exists( 'mia_contenuti_importa' ) ) { mia_contenuti_importa(); } flush_rewrite_rules();"
+    }
+  ]
+}

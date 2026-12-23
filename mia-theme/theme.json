@@ -1,0 +1,131 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "720px",
+      "wideSize": "1400px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        {
+          "slug": "notte",
+          "name": "Notte",
+          "color": "#121936"
+        },
+        {
+          "slug": "notte-chiara",
+          "name": "Notte chiara",
+          "color": "#1d274f"
+        },
+        {
+          "slug": "lampione",
+          "name": "Lampione",
+          "color": "#ffc978"
+        },
+        {
+          "slug": "rosso",
+          "name": "Rosso gilet",
+          "color": "#c5302b"
+        },
+        {
+          "slug": "alba",
+          "name": "Alba",
+          "color": "#dde2ef"
+        },
+        {
+          "slug": "luna",
+          "name": "Luna",
+          "color": "#f1f3fa"
+        },
+        {
+          "slug": "inchiostro",
+          "name": "Inchiostro",
+          "color": "#2b1a0c"
+        },
+        {
+          "slug": "cartone",
+          "name": "Cartone",
+          "color": "#c1925c"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "apfel",
+          "name": "Apfel Grotezk",
+          "fontFamily": "\"Apfel Grotezk\", system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Apfel Grotezk",
+              "fontWeight": "400",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/ApfelGrotezk-Regular.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Apfel Grotezk",
+              "fontWeight": "500",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/ApfelGrotezk-Mittel.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Apfel Grotezk",
+              "fontWeight": "700",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/ApfelGrotezk-Fett.woff2"
+              ]
+            },
+            {
+              "fontFamily": "Apfel Grotezk",
+              "fontWeight": "900",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/ApfelGrotezk-Satt.woff2"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--notte)",
+      "text": "var(--wp--preset--color--luna)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--apfel)"
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "inherit"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Testata",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Piè di pagina",
+      "area": "footer"
+    }
+  ]
+}
