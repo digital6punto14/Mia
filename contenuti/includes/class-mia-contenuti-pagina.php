@@ -51,6 +51,8 @@ final class Mia_Contenuti_Pagina {
 					'contenuti'   => __( 'Preparo pagine, notizie e progetti', 'mia-contenuti' ),
 					'testi'       => __( 'Scrivo i testi', 'mia-contenuti' ),
 					'opzioni'     => __( 'Sistemo le impostazioni', 'mia-contenuti' ),
+					'seo'         => __( 'Scrivo titoli e descrizioni per i motori di ricerca', 'mia-contenuti' ),
+					'llms'        => __( 'Preparo l’elenco per gli assistenti AI', 'mia-contenuti' ),
 					'fine'        => __( 'Importazione finita', 'mia-contenuti' ),
 				),
 				'voci'     => array(

@@ -35,7 +35,7 @@ function mia_theme_stili_blocchi(): void {
 	foreach ( (array) glob( get_theme_file_path( 'assets/css/blocks' ) . '/*.css' ) as $file ) {
 		$nome = basename( $file, '.css' );
 		wp_enqueue_block_style(
-			preg_replace( '/^(core|mia|mailchimp-for-wp)-/', '$1/', $nome ),
+			preg_replace( '/^(core|mia|mailchimp-for-wp|yoast-seo)-/', '$1/', $nome ),
 			array(
 				'handle' => 'mia-theme-' . $nome,
 				'src'    => get_theme_file_uri( 'assets/css/blocks/' . $nome . '.css' ),

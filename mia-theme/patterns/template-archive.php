@@ -13,7 +13,9 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:group {"tagName":"main","align":"full","className":"is-style-schema-alba","layout":{"type":"default"}} -->
 <main class="wp-block-group alignfull is-style-schema-alba"><!-- wp:cover {"isUserOverlayColor":true,"gradient":"velo-copertina","contentPosition":"bottom left","align":"full","className":"is-style-casa","layout":{"type":"default"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-bottom-left is-style-casa"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim has-background-gradient has-velo-copertina-gradient-background"></span><div class="wp-block-cover__inner-container"><!-- wp:query-title {"type":"archive","showPrefix":false,"fontSize":"copertina-grande"} /-->
+<div class="wp-block-cover alignfull has-custom-content-position is-position-bottom-left is-style-casa"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim has-background-gradient has-velo-copertina-gradient-background"></span><div class="wp-block-cover__inner-container"><!-- wp:yoast-seo/breadcrumbs /-->
+
+<!-- wp:query-title {"type":"archive","showPrefix":false,"fontSize":"copertina-grande"} /-->
 
 <!-- wp:term-description /--></div></div>
 <!-- /wp:cover -->

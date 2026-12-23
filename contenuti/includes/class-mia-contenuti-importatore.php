@@ -62,6 +62,8 @@ final class Mia_Contenuti_Importatore {
 			'contenuti'   => $this->dati['contenuti'],
 			'testi'       => $this->dati['contenuti'],
 			'opzioni'     => array( true ),
+			'seo'         => $this->dati['contenuti'],
+			'llms'        => array( true ),
 		);
 		$nomi = array_keys( $fasi );
 		add_filter( 'pre_wp_unique_post_slug', array( self::class, 'slug_numerico' ), 10, 5 );
@@ -110,13 +112,15 @@ final class Mia_Contenuti_Importatore {
 	 * @param bool $finito Finito.
 	 */
 	private function esito( bool $finito ): array {
-		$totale = count( $this->dati['media'] ) + count( $this->dati['sostenitori'] ) + 2 * count( $this->dati['contenuti'] ) + 1;
+		$totale = count( $this->dati['media'] ) + count( $this->dati['sostenitori'] ) + 3 * count( $this->dati['contenuti'] ) + 2;
 		$prima  = array(
 			'media'       => 0,
 			'sostenitori' => count( $this->dati['media'] ),
 			'contenuti'   => count( $this->dati['media'] ) + count( $this->dati['sostenitori'] ),
 			'testi'       => count( $this->dati['media'] ) + count( $this->dati['sostenitori'] ) + count( $this->dati['contenuti'] ),
-			'opzioni'     => $totale - 1,
+			'opzioni'     => $totale - 2 - count( $this->dati['contenuti'] ),
+			'seo'         => $totale - 1 - count( $this->dati['contenuti'] ),
+			'llms'        => $totale - 1,
 			'fine'        => $totale,
 		);
 		return array(
@@ -340,6 +344,24 @@ final class Mia_Contenuti_Importatore {
 	}
 
 	/**
+	 * Titolo e descrizione per i motori di ricerca, anche nei contenuti lasciati com'erano.
+	 *
+	 * @param array $c Contenuto.
+	 */
+	private function fai_seo( array $c ): void {
+		Mia_Contenuti_Seo::contenuto( $c['chiave'], (int) ( $this->stato['id'][ $c['chiave'] ] ?? 0 ), $this->stato['riscrivi'] );
+	}
+
+	/**
+	 * Le pagine per gli agenti AI, alla fine: Yoast scrive il file con gli indirizzi e i testi già pronti.
+	 */
+	private function fai_llms(): void {
+		if ( Mia_Contenuti_Seo::attivo() && ( ! self::gia_fatta() || $this->stato['riscrivi'] ) ) {
+			Mia_Contenuti_Seo::llms( $this->stato['id'] );
+		}
+	}
+
+	/**
 	 * Impostazioni del sito: solo la prima volta, o quando si riscrive.
 	 */
 	private function fai_opzioni(): void {
@@ -364,6 +386,20 @@ final class Mia_Contenuti_Importatore {
 				$this->stato['avvisi']
 			);
 			set_theme_mod( 'custom_logo', $logo );
+		}
+		if ( Mia_Contenuti_Seo::attivo() ) {
+			$foto = Mia_Contenuti_Libreria::carica(
+				array(
+					'file'    => 'condivisione.jpg',
+					'origine' => 'mia-condivisione.jpg',
+					'alt'     => 'Una persona di MIA di spalle, di notte, con il gilet rosso e una scatola di cartone a tracolla',
+				),
+				$this->stato['avvisi']
+			);
+			Mia_Contenuti_Seo::impostazioni( $foto );
+			Mia_Contenuti_Seo::condivisione( array( $id['home'] ?? 0, $id['notizie'] ?? 0 ), $foto );
+		} else {
+			$this->stato['avvisi'][] = __( 'Yoast SEO non è attivo: titoli e descrizioni per i motori di ricerca non sono stati impostati.', 'mia-contenuti' );
 		}
 		$this->cookie();
 		$this->newsletter();

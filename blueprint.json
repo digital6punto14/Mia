@@ -189,7 +189,7 @@
     },
     {
       "step": "runPHP",
-      "code": "<?php require '/wordpress/wp-load.php'; wp_set_current_user( 1 ); if ( function_exists( 'mia_contenuti_importa' ) ) { mia_contenuti_importa(); } flush_rewrite_rules();"
+      "code": "<?php require '/wordpress/wp-load.php'; wp_set_current_user( 1 ); if ( function_exists( 'mia_contenuti_importa' ) ) { wp_delete_post( 1, true ); wp_delete_post( 2, true ); mia_contenuti_importa(); } flush_rewrite_rules();"
     }
   ]
 }

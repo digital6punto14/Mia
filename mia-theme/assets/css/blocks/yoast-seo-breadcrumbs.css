@@ -1,0 +1,5 @@
+/* Percorso: una riga sola; se il titolo è lungo si accorcia, perché è scritto subito sotto. */
+.yoast-breadcrumbs { overflow: hidden; margin: 0 -6px; padding: 4px 6px; font-size: 1rem; line-height: 1.5; white-space: nowrap; text-overflow: ellipsis; text-shadow: 0 0 3px #0b1026, 0 0 8px #0b1026, 0 0 16px #0b1026; }
+.wp-block-cover__inner-container:has(> .yoast-breadcrumbs) { min-width: 0; }
+.yoast-breadcrumbs a { display: inline-block; padding: 2px 0; color: inherit; text-decoration: underline transparent; text-underline-offset: 4px; transition: text-decoration-color .3s; }
+.yoast-breadcrumbs a:hover { text-decoration-color: currentColor; }

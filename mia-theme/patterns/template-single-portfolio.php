@@ -13,7 +13,9 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:group {"tagName":"main","align":"full","className":"is-style-schema-alba","layout":{"type":"default"}} -->
 <main class="wp-block-group alignfull is-style-schema-alba"><!-- wp:cover {"useFeaturedImage":true,"isUserOverlayColor":true,"gradient":"velo-copertina","contentPosition":"bottom left","align":"full","className":"is-style-casa","layout":{"type":"default"}} -->
-<div class="wp-block-cover alignfull has-custom-content-position is-position-bottom-left is-style-casa"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim has-background-gradient has-velo-copertina-gradient-background"></span><div class="wp-block-cover__inner-container"><!-- wp:post-title {"level":1} /--></div></div>
+<div class="wp-block-cover alignfull has-custom-content-position is-position-bottom-left is-style-casa"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-100 has-background-dim has-background-gradient has-velo-copertina-gradient-background"></span><div class="wp-block-cover__inner-container"><!-- wp:yoast-seo/breadcrumbs /-->
+
+<!-- wp:post-title {"level":1} /--></div></div>
 <!-- /wp:cover -->
 
 <!-- wp:group {"align":"full","className":"is-style-schema-notte mia-dati-progetto","style":{"spacing":{"padding":{"top":"var:preset|spacing|media","bottom":"var:preset|spacing|media","left":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dmargine)","right":"var(\u002d\u002dwp\u002d\u002dcustom\u002d\u002dmargine)"}}},"layout":{"type":"default"}} -->

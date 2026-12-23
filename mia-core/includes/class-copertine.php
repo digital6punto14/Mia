@@ -132,6 +132,14 @@ final class Copertine {
 		if ( ! empty( $blocco['attrs']['useFeaturedImage'] ) ) {
 			self::$foto = 0;
 		}
+		// La foto dell'elenco notizie sta nel template: WordPress non ne conosce le misure e non le dà la precedenza.
+		if ( is_home() && str_contains( $blocco['attrs']['className'] ?? '', 'is-style-casa' ) ) {
+			$tag = new \WP_HTML_Tag_Processor( $html );
+			if ( $tag->next_tag( 'img' ) && null === $tag->get_attribute( 'fetchpriority' ) ) {
+				$tag->set_attribute( 'fetchpriority', 'high' );
+				return $tag->get_updated_html();
+			}
+		}
 		return $html;
 	}
 

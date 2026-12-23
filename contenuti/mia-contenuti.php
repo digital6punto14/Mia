@@ -3,7 +3,7 @@
  * Plugin Name:       MIA Contenuti
  * Plugin URI:        https://www.milanoinazione.org
  * Description:       Importatore dei contenuti di MIA: si usa da Strumenti → Contenuti MIA, poi si elimina.
- * Version:           0.4.0
+ * Version:           0.5.0
  * Requires at least: 7.1
  * Requires PHP:      8.3
  * Author:            6.14
@@ -20,6 +20,7 @@ defined( 'ABSPATH' ) || exit;
 define( 'MIA_CONTENUTI_DIR', plugin_dir_path( __FILE__ ) );
 
 require_once MIA_CONTENUTI_DIR . 'includes/class-mia-contenuti-libreria.php';
+require_once MIA_CONTENUTI_DIR . 'includes/class-mia-contenuti-seo.php';
 require_once MIA_CONTENUTI_DIR . 'includes/class-mia-contenuti-importatore.php';
 if ( is_admin() ) {
 	require_once MIA_CONTENUTI_DIR . 'includes/class-mia-contenuti-pagina.php';
