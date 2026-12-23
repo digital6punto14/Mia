@@ -1,0 +1,9 @@
+/* Modulo della newsletter. */
+.mc4wp-form p { margin: 0 0 14px; }
+.mc4wp-form label { display: block; max-width: 30em; }
+.mc4wp-form :is(input[type="text"], input[type="email"]) { display: block; width: 100%; height: 52px; box-sizing: border-box; margin-top: 4px; padding: 0 14px; border: 1.5px solid #5b678f; border-radius: 3px; background: #f6f7fc; color: var(--wp--preset--color--notte); font: inherit; }
+.mc4wp-form label:has(input[type="checkbox"]) { display: flex; gap: 10px; align-items: start; }
+.mc4wp-form input[type="checkbox"] { flex: none; width: 22px; height: 22px; margin: 3px 0 0; accent-color: var(--wp--preset--color--notte); }
+.mc4wp-form [type="submit"] { min-height: 52px; margin-top: 10px; padding: 0 26px; border: 0; border-radius: 2px; background: var(--wp--preset--color--notte); color: var(--wp--preset--color--luna); font: inherit; font-weight: 500; cursor: pointer; }
+.mc4wp-form [type="submit"]:hover { background: color-mix(in srgb, var(--wp--preset--color--notte-chiara), #fff 12%); }
+.mc4wp-form .mc4wp-alert { margin-top: 14px; font-weight: 500; }

@@ -1,0 +1,60 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/apertura",
+	"title": "Apertura con video",
+	"category": "mia",
+	"icon": "cover-image",
+	"description": "La prima schermata: si entra dalla sagoma della casa, con foto, video e testi.",
+	"textdomain": "mia-core",
+	"attributes": {
+		"align": {
+			"type": "string",
+			"default": "full"
+		},
+		"immagine": {
+			"type": "object",
+			"default": {}
+		},
+		"focale": {
+			"type": "object",
+			"default": {}
+		},
+		"video": {
+			"type": "string",
+			"default": ""
+		},
+		"tratti": {
+			"type": "string",
+			"default": ""
+		},
+		"fiducia": {
+			"type": "string",
+			"default": "Prima la fiducia."
+		},
+		"casa": {
+			"type": "string",
+			"default": "Poi la casa."
+		},
+		"audio": {
+			"type": "string",
+			"default": "Guarda con l’audio"
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": false,
+		"align": [
+			"full"
+		],
+		"multiple": false
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"mia-comune",
+		"file:./style-index.css"
+	],
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

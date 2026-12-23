@@ -1,0 +1,50 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/rifugio",
+	"title": "Rifugio che cambia forma",
+	"category": "mia",
+	"icon": "admin-home",
+	"description": "Una foto a tutto schermo per ogni forma: cambiano con lo scorrimento.",
+	"textdomain": "mia-core",
+	"attributes": {
+		"align": {
+			"type": "string",
+			"default": "full"
+		},
+		"navigazione": {
+			"type": "string",
+			"default": "nessuna"
+		},
+		"numero": {
+			"type": "boolean",
+			"default": false
+		},
+		"etichettaTitolo": {
+			"type": "string",
+			"default": ""
+		},
+		"etichettaTesto": {
+			"type": "string",
+			"default": ""
+		},
+		"etichettaLink": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": false,
+		"align": [
+			"full"
+		]
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"file:./style-index.css"
+	],
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

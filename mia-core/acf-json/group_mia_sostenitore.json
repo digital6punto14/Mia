@@ -1,0 +1,58 @@
+{
+    "key": "group_mia_sostenitore",
+    "title": "Dati del sostenitore",
+    "fields": [
+        {
+            "key": "field_mia_sito",
+            "label": "Sito web",
+            "name": "sito",
+            "type": "url",
+            "instructions": "Il logo porta a questo indirizzo. Vuoto: il logo non è un link.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_mia_in_home",
+            "label": "Mostra in home",
+            "name": "in_home",
+            "type": "true_false",
+            "instructions": "",
+            "message": "",
+            "default_value": 1,
+            "ui": 1,
+            "ui_on_text": "Sì",
+            "ui_off_text": "No",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "mia_sostenitore"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 1,
+    "modified": 1798000000
+}

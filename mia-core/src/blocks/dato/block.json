@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/dato",
+	"title": "Dato da copiare",
+	"category": "mia",
+	"icon": "clipboard",
+	"description": "IBAN o codice fiscale, con il pulsante per copiarlo.",
+	"textdomain": "mia-core",
+	"attributes": {
+		"dato": {
+			"type": "string",
+			"default": "iban"
+		},
+		"testo": {
+			"type": "string",
+			"default": ""
+		},
+		"cornice": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true,
+			"lineHeight": true,
+			"__experimentalFontWeight": true
+		},
+		"color": {
+			"text": true,
+			"background": false
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"mia-comune",
+		"file:./style-index.css"
+	],
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

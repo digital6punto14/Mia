@@ -1,0 +1,19 @@
+/* Elementi comuni: pulsante di pausa, avviso, stato vuoto, video esterni. */
+.mia-pausa { display: none; padding: 8px 0; border: 0; background: none; color: inherit; font: inherit; font-size: 1rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; cursor: pointer; }
+.mia-pausa.is-pronto { display: inline-block; }
+.mia-pausa:hover { text-decoration-thickness: 3px; }
+.is-style-cartello-storto + .mia-pausa { position: absolute; z-index: 2; right: var(--wp--custom--margine, 24px); bottom: clamp(10px, 2vw, 30px); margin: 0; }
+@media (max-width: 860px) { .is-style-cartello-storto + .mia-pausa { top: 292px; right: auto; bottom: auto; left: var(--wp--custom--margine, 24px); } }
+.mia-fermo :is(.is-style-cartello-storto > *) { animation-play-state: paused; }
+.mia-avviso { position: fixed; z-index: 80; left: 50%; bottom: 28px; width: max-content; max-width: 90vw; padding: 14px 22px; box-sizing: border-box; border-radius: 3px; background: var(--wp--preset--color--notte, #121936); color: var(--wp--preset--color--luna, #fff); transform: translate(-50%, 200%); visibility: hidden; transition: transform .5s var(--wp--custom--curva, ease), visibility .5s; }
+.mia-avviso.is-visibile { transform: translate(-50%, 0); visibility: visible; }
+@media (max-width: 1080px) { .mia-avviso { bottom: 86px; } }
+.mia-vuoto { padding: 16px; border: 1px dashed currentColor; font-size: 1rem; }
+.mia-vuoto p { margin: 0; }
+.mia-video { position: relative; display: grid; place-items: center; aspect-ratio: 16 / 9; margin-inline: 0; overflow: hidden; background: var(--wp--preset--color--notte-fonda, #090d20); color: var(--wp--preset--color--luna, #fff); }
+.mia-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.mia-video__avvia { display: grid; place-items: center; width: 92px; height: 98px; padding: 26px 0 0; border: 0; background: var(--wp--preset--color--lampione, #ffc978); clip-path: var(--mia-casa); cursor: pointer; transition: transform .4s var(--wp--custom--curva, ease); }
+.mia-video__avvia:hover { transform: scale(1.08); }
+.mia-video__avvia:focus-visible { outline-offset: -8px; outline-color: var(--wp--preset--color--notte, #121936); }
+.mia-video__avvia::before { content: ""; width: 26px; height: 30px; margin-left: 6px; background: var(--wp--preset--color--notte, #121936); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.mia-video__nota { position: absolute; inset: auto 16px 16px; margin: 0; font-size: 1rem; text-align: center; }

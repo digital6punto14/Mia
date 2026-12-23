@@ -1,0 +1,53 @@
+{
+    "key": "group_mia_progetto",
+    "title": "Dati del progetto",
+    "fields": [
+        {
+            "key": "field_mia_periodo",
+            "label": "Periodo",
+            "name": "gt_project_date",
+            "type": "text",
+            "instructions": "Per esempio: Marzo 2018. Vuoto: non si mostra.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_mia_partner",
+            "label": "Partner o referenti",
+            "name": "gt_client_name",
+            "type": "text",
+            "instructions": "Vuoto: non si mostra.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            }
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "portfolio"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 1,
+    "modified": 1798000000
+}

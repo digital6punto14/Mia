@@ -24,7 +24,7 @@ defined( 'ABSPATH' ) || exit;
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/#aiutaci' ) ); ?>">Dona ora</a></div>
 <!-- /wp:button -->
 
-<!-- wp:button {"className":"is-style-outline"} -->
+<!-- wp:button {"metadata":{"bindings":{"url":{"source":"mia/sito","args":{"campo":"candidature"}}}},"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://forms.gle/DG6QNmxA3TeBzfig8">Diventa volontario</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>

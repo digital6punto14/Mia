@@ -1,0 +1,56 @@
+/* Di base le forme sono una sotto l'altra: così restano senza JavaScript o con movimento ridotto. */
+.mia-rifugio { --mia-fuoco: var(--wp--preset--color--lampione); --mia-chiave: var(--wp--preset--color--lampione); background: var(--wp--preset--color--rifugio, #1a110a); color: var(--wp--preset--color--luna, #fff); counter-reset: forma; }
+.mia-rifugio__scena { padding: clamp(60px, 8vw, 120px) var(--wp--custom--margine); }
+.mia-rifugio__intro { max-width: 27em; margin-block: 0; }
+.mia-rifugio__intro > * { margin-block: 0; }
+.mia-rifugio__intro > * + * { margin-block-start: 12px; }
+.mia-rifugio__intro :is(h2, h3) { color: inherit; }
+.mia-rifugio__intro :is(h2, h3):not([class*="-font-size"], [style*="font-size"]) { font-size: clamp(1.7rem, 2.8vw, 2.8rem); }
+.mia-forma { position: relative; margin: 40px 0 0; counter-increment: forma; }
+.mia-forma img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.mia-forma p { max-width: 78%; margin: 16px 0 0; font-size: var(--wp--preset--font-size--titolo-medio); line-height: .95; letter-spacing: -.04em; }
+.con-numero .mia-forma p::before { content: counter(forma); display: block; margin-bottom: 12px; font-size: 1.1rem; line-height: 1; letter-spacing: 0; }
+.mia-rifugio__etichetta { display: block; width: max-content; margin: 40px 0 0 auto; color: var(--wp--preset--color--inchiostro, #2b1a0c); text-align: center; text-decoration: none; transform-origin: 50% 0; transition: transform .9s var(--wp--custom--molla, ease); filter: drop-shadow(0 10px 12px rgb(8 10 25 / .38)); }
+.mia-rifugio__etichetta:hover { transform: rotate(4deg); }
+.mia-rifugio__etichetta svg { position: relative; z-index: 1; display: block; width: 60px; height: 150px; margin: 0 auto -14px; }
+.mia-rifugio__etichetta path { fill: none; stroke: #e9dcc6; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.mia-rifugio__etichetta > span { display: block; padding: 36px 26px 20px; background: radial-gradient(circle at 50% 18px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), var(--wp--preset--color--cartone, #c1925c) url("../../../assets/img/cartone.webp") center / 520px; clip-path: var(--mia-taglio); }
+.mia-rifugio__etichetta b { display: block; font-size: clamp(1.7rem, 2.5vw, 2.5rem); font-weight: 900; line-height: 1; letter-spacing: -.02em; }
+.mia-rifugio__comandi { display: none; }
+
+/* Con lo scorrimento: una schermata ferma, una forma alla volta. */
+.mia-rifugio.is-vivo { height: calc((var(--n) + .2) * 100vh); height: calc((var(--n) + .2) * 100svh); }
+.is-vivo .mia-rifugio__scena { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 0; overflow: hidden; }
+.is-vivo .mia-rifugio__intro { position: absolute; z-index: 2; left: var(--wp--custom--margine); top: clamp(96px, 13vh, 130px); }
+.is-vivo .mia-forma { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity .18s linear; pointer-events: none; }
+.is-vivo .mia-forma.is-attiva { opacity: 1; }
+.is-vivo .mia-forma img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; object-position: 50% 100%; transform: scale(1.2); transform-origin: 50% 92%; }
+.is-vivo .mia-forma::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(18 14 14 / .72), transparent 38% 58%, rgb(18 14 14 / .82)); }
+.is-vivo .mia-forma p { position: absolute; z-index: 1; left: var(--wp--custom--margine); right: var(--wp--custom--margine); bottom: clamp(30px, 5vh, 56px); margin: 0; font-size: var(--wp--preset--font-size--titolo-grande); }
+.is-vivo .mia-rifugio__etichetta { position: absolute; z-index: 3; top: 0; right: clamp(20px, 6vw, 100px); margin: 0; transform: translateY(-110%); visibility: hidden; transition: transform .9s var(--wp--custom--molla, ease), visibility .9s; }
+.is-vivo .mia-rifugio__etichetta.is-visibile { transform: none; visibility: visible; }
+.is-vivo .mia-rifugio__etichetta.is-visibile:hover { transform: rotate(4deg); }
+.is-vivo .mia-rifugio__comandi { position: absolute; z-index: 3; right: var(--wp--custom--margine); bottom: clamp(30px, 5vh, 56px); display: flex; align-items: center; gap: 20px; }
+.mia-rifugio__punti { display: flex; }
+.mia-rifugio__punti button { display: grid; place-items: center; width: 28px; height: 44px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+.mia-rifugio__punti button::before { content: ""; box-sizing: border-box; width: 14px; height: 14px; border: 1.5px solid currentColor; border-radius: 50%; transition: .4s; }
+.mia-rifugio__punti [aria-current]::before { border-color: var(--mia-evidenza, var(--mia-chiave)); background: var(--mia-evidenza, var(--mia-chiave)); box-shadow: 0 0 18px 4px color-mix(in srgb, var(--mia-evidenza, var(--mia-chiave)) 50%, transparent); }
+.mia-rifugio__scorri { min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-underline-offset: .25em; cursor: pointer; }
+.mia-rifugio__scorri.is-finito { visibility: hidden; }
+
+@media (max-width: 860px) {
+	.mia-forma p { max-width: 100%; }
+	.is-vivo .mia-rifugio__intro { top: 34px; right: var(--wp--custom--margine); max-width: none; }
+	.is-vivo .mia-forma img { inset: 16% 0 auto; height: 64%; object-position: 50% 50%; transform: scale(1.12); }
+	.is-vivo .mia-forma p { bottom: 100px; }
+	.is-vivo .mia-rifugio__etichetta { top: 236px; right: 14px; transform: translateY(-260%); }
+	.is-vivo .mia-rifugio__etichetta svg { height: 80px; }
+	.is-vivo .mia-rifugio__comandi { bottom: 210px; }
+}
+
+/* Editor */
+.mia-rifugio.is-editor { padding: 40px var(--wp--custom--margine); }
+.is-editor .mia-rifugio__interni > * { margin-block-start: 28px; }
+.is-editor .mia-forma { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: center; margin: 28px 0 0; }
+.is-editor .mia-forma p { max-width: none; margin: 0; }
+.mia-forma__manca { display: grid; place-items: center; aspect-ratio: 16 / 9; padding: 12px; background: rgb(255 255 255 / .12); font-size: .9rem; text-align: center; }

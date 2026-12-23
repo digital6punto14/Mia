@@ -18,9 +18,7 @@ defined( 'ABSPATH' ) || exit;
 <p>Codice fiscale</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"style":{"typography":{"fontWeight":"900","lineHeight":"1","letterSpacing":"-0.02em"}},"fontSize":"titolo-medio"} -->
-<p class="has-titolo-medio-font-size" style="font-weight:900;letter-spacing:-0.02em;line-height:1">97633910159</p>
-<!-- /wp:paragraph -->
+<!-- wp:mia/dato {"dato":"cf","cornice":true,"style":{"typography":{"fontWeight":"900","lineHeight":"1"}},"fontSize":"titolo-medio"} /-->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-collegamento"} -->

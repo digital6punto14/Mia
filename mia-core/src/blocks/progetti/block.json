@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/progetti",
+	"title": "Progetti",
+	"category": "mia",
+	"icon": "portfolio",
+	"description": "Elenco dei progetti, a righe o a griglia. Testi e foto vengono dalle schede.",
+	"textdomain": "mia-core",
+	"attributes": {
+		"formato": {
+			"type": "string",
+			"default": "righe"
+		},
+		"scelti": {
+			"type": "array",
+			"default": []
+		},
+		"escludi": {
+			"type": "array",
+			"default": []
+		},
+		"quanti": {
+			"type": "number",
+			"default": 0
+		},
+		"parole": {
+			"type": "number",
+			"default": 30
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

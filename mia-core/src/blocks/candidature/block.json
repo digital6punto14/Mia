@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/candidature",
+	"title": "Candidature dei volontari",
+	"category": "mia",
+	"icon": "groups",
+	"description": "Testo e pulsante che cambiano quando le candidature sono aperte o chiuse.",
+	"textdomain": "mia-core",
+	"attributes": {
+		"testoAperte": {
+			"type": "string",
+			"default": "Se sei interessato compila il form che trovi al seguente link e ti ricontatteremo al più presto per spiegarti come far parte di MIA ODV: ti aspettiamo!"
+		},
+		"pulsanteAperte": {
+			"type": "string",
+			"default": "Compila il questionario"
+		},
+		"testoChiuse": {
+			"type": "string",
+			"default": "Abbiamo momentaneamente sospeso la possibilità di inviare nuove candidature a socio volontario. Ti invitiamo a tornare a visitare il nostro sito prossimamente."
+		},
+		"pulsanteChiuse": {
+			"type": "string",
+			"default": "Scopri di più"
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"file:./style-index.css"
+	],
+	"render": "file:./render.php"
+}

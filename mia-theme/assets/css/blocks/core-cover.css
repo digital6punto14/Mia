@@ -1,5 +1,5 @@
 /* Copertina: la foto si apre dalla sagoma della casa. Senza foto resta il cielo con lo skyline. */
-.wp-block-cover.is-style-casa { min-height: 100vh; min-height: 100svh; padding: 150px var(--wp--custom--margine) clamp(30px, 3.6vw, 56px); overflow: hidden; color: var(--wp--preset--color--luna); background: linear-gradient(#0c1229, #121936 40%, #1d274f); --mia-fuoco: var(--wp--preset--color--lampione); --mia-chiave: var(--wp--preset--color--lampione); }
+.wp-block-cover.is-style-casa { min-height: 100vh; min-height: 100svh; padding: 150px var(--wp--custom--margine) clamp(30px, 3.6vw, 56px); overflow: hidden; color: var(--wp--preset--color--luna); background: linear-gradient(color-mix(in srgb, var(--wp--preset--color--notte) 36%, var(--wp--preset--color--notte-fonda)), var(--wp--preset--color--notte) 40%, var(--wp--preset--color--notte-chiara)); --mia-fuoco: var(--wp--preset--color--lampione); --mia-chiave: var(--wp--preset--color--lampione); }
 .wp-block-cover.is-style-casa :is(h1, h2) { color: inherit; margin: 0; max-width: 15em; }
 .wp-block-cover.is-style-casa .wp-block-cover__inner-container { width: 100%; }
 .wp-block-cover.is-style-casa .wp-block-cover__inner-container > * + * { margin-block-start: clamp(16px, 2vw, 30px); }

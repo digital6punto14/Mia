@@ -3,7 +3,7 @@
  * Plugin Name:       MIA Core
  * Plugin URI:        https://www.milanoinazione.org
  * Description:       Contenuti, campi, blocchi, impostazioni, SEO e funzioni per gli agenti AI del sito MIA.
- * Version:           0.1.0
+ * Version:           0.3.0
  * Requires at least: 7.1
  * Requires PHP:      8.3
  * Author:            6.14
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MIA_CORE_VERSION', '0.1.0' );
+define( 'MIA_CORE_VERSION', '0.3.0' );
 define( 'MIA_CORE_FILE', __FILE__ );
 define( 'MIA_CORE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MIA_CORE_URL', plugin_dir_url( __FILE__ ) );
@@ -37,3 +37,6 @@ spl_autoload_register(
 );
 
 Mia\Core\Plugin::avvia();
+
+register_activation_hook( __FILE__, array( Mia\Core\Plugin::class, 'attiva' ) );
+register_deactivation_hook( __FILE__, array( Mia\Core\Plugin::class, 'disattiva' ) );

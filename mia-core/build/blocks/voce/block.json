@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "mia/voce",
+  "title": "Voce",
+  "category": "mia",
+  "icon": "minus",
+  "description": "Una delle Attività: titolo, testo e foto.",
+  "textdomain": "mia-core",
+  "parent": [
+    "mia/attivita"
+  ],
+  "attributes": {
+    "titolo": {
+      "type": "string",
+      "default": ""
+    },
+    "immagine": {
+      "type": "object",
+      "default": {}
+    },
+    "focale": {
+      "type": "object",
+      "default": {}
+    },
+    "aperta": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "html": false,
+    "anchor": false,
+    "spacing": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

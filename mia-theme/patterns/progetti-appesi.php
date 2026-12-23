@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Due progetti in evidenza
+ * Title: Idee e progetti
  * Slug: mia-theme/progetti-appesi
  * Categories: mia-sezioni
  *
@@ -52,9 +52,5 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-notte"} -->
-<div class="wp-block-button is-style-notte"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( home_url( '/project/' ) ); ?>">Tutti i progetti</a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons --></section>
+<!-- wp:mia/progetti {"style":{"spacing":{"margin":{"top":"var:preset|spacing|molto-grande"}}}} /--></section>
 <!-- /wp:group -->

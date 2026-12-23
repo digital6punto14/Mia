@@ -1,0 +1,6 @@
+.mia-dato { display: grid; justify-items: start; }
+.mia-dato__valore { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.mia-dato button { padding: 8px 0; border: 0; background: none; color: inherit; font: inherit; font-size: var(--wp--preset--font-size--testo); font-weight: 400; line-height: 1.5; letter-spacing: 0; text-align: left; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; cursor: pointer; }
+.mia-dato button:hover { text-decoration-thickness: 3px; }
+.mia-dato.con-cornice button { min-height: 50px; margin-top: 24px; padding: 0 20px; border: 2px solid currentColor; border-radius: 2px; font-weight: 500; text-decoration: none; }
+.mia-dato.con-cornice button:hover { border-color: var(--wp--preset--color--inchiostro, #2b1a0c); background: var(--wp--preset--color--inchiostro, #2b1a0c); color: #f3d9b4; }

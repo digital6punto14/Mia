@@ -1,0 +1,30 @@
+.mia-attivita { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(28px, 5vw, 90px); align-items: start; }
+.mia-attivita.senza-foto { grid-template-columns: minmax(0, 1fr); }
+.mia-attivita__foto { position: relative; aspect-ratio: 1 / 1.08; overflow: hidden; clip-path: polygon(50% 0, 100% 23%, 100% 100%, 0 100%, 0 23%); }
+.mia-attivita__foto span { position: absolute; inset: 0; opacity: 0; transition: opacity .8s; }
+.mia-attivita__foto .is-attiva { opacity: 1; }
+.mia-attivita__foto img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.mia-voce { border-top: 1px solid var(--mia-linea, currentColor); }
+.mia-voce:last-child { border-bottom: 1px solid var(--mia-linea, currentColor); }
+.mia-voce summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 24px 0; cursor: pointer; list-style: none; }
+.mia-voce summary::-webkit-details-marker { display: none; }
+.mia-voce__titolo.mia-voce__titolo { margin: 0; color: inherit; font-size: clamp(1.7rem, 3.3vw, 3.3rem); line-height: 1.05; letter-spacing: -.025em; }
+/* La lampadina che si accende. */
+.mia-voce summary::after { content: ""; flex: none; width: 18px; height: 18px; box-sizing: border-box; border: 1.5px solid currentColor; border-radius: 50%; transition: .4s; }
+.mia-voce summary:hover, .mia-voce[open] summary { color: var(--mia-evidenza, var(--mia-chiave)); }
+.mia-voce[open] summary::after { background: currentColor; box-shadow: 0 0 26px 7px color-mix(in srgb, currentColor 50%, transparent); }
+.mia-voce__testo { display: grid; gap: 14px; max-width: 36em; padding-bottom: 32px; }
+.mia-voce__testo > * { margin: 0; }
+.mia-attivita { interpolate-size: allow-keywords; }
+.mia-voce::details-content { height: 0; overflow: clip; transition: height .55s var(--wp--custom--curva, ease), content-visibility .55s allow-discrete; }
+.mia-voce[open]::details-content { height: auto; }
+.senza-moto :is(.mia-attivita__foto span, .mia-voce, .mia-voce summary::after) { transition: none; }
+.senza-moto .mia-voce::details-content { transition: none; }
+@media (max-width: 860px) { .mia-attivita { grid-template-columns: minmax(0, 1fr); } }
+
+/* Nell'editor ogni voce mostra la sua foto accanto al testo. */
+.mia-attivita.is-editor { display: block; }
+.mia-voce.is-editor { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 24px; padding: 24px 0; }
+.mia-voce.is-editor > img, .mia-voce__manca { width: 180px; aspect-ratio: 1 / 1.08; object-fit: cover; clip-path: polygon(50% 0, 100% 23%, 100% 100%, 0 100%, 0 23%); }
+.mia-voce__manca { display: grid; place-items: center; box-sizing: border-box; padding: 40px 12px 12px; background: rgb(128 128 128 / .3); font-size: .9rem; text-align: center; }
+.mia-voce.is-editor .mia-voce__testo { margin-top: 16px; padding-bottom: 0; }

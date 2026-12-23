@@ -20,19 +20,13 @@ defined( 'ABSPATH' ) || exit;
 <h3 class="wp-block-heading">Dona denaro</h3>
 <!-- /wp:heading -->
 
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=CAQEPCKXXBFAW">Dona tramite PayPal</a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons -->
+<!-- wp:mia/donazione /-->
 
-<!-- wp:paragraph -->
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"mia/sito","args":{"campo":"bonifico"}}}}} -->
 <p>Oppure con un bonifico intestato a MIA MILANO IN AZIONE<br>Unicredit, IBAN</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"fontSize":"medio"} -->
-<p class="has-medio-font-size">IT 57 M 02008 01730 000102343569</p>
-<!-- /wp:paragraph --></div>
+<!-- wp:mia/dato {"fontSize":"medio"} /--></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"40.4%"} -->
@@ -45,9 +39,7 @@ defined( 'ABSPATH' ) || exit;
 <p>Codice fiscale</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph {"style":{"typography":{"fontWeight":"900","lineHeight":"1","letterSpacing":"-0.02em"}},"fontSize":"titolo-medio"} -->
-<p class="has-titolo-medio-font-size" style="font-weight:900;letter-spacing:-0.02em;line-height:1">97633910159</p>
-<!-- /wp:paragraph -->
+<!-- wp:mia/dato {"dato":"cf","cornice":true,"style":{"typography":{"fontWeight":"900","lineHeight":"1"}},"fontSize":"titolo-medio"} /-->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-collegamento"} -->
@@ -72,19 +64,15 @@ defined( 'ABSPATH' ) || exit;
 <p>Tutti possono fare una prova dell’attività: chi poi deciderà di impegnarsi continuativamente dovrà iscriversi e versare la quota associativa annuale (15 € per gli under 26, 30 € per gli over).</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:paragraph -->
-<p>Se sei interessato compila il form che trovi al seguente link e ti ricontatteremo al più presto per spiegarti come far parte di MIA ODV: ti aspettiamo!</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-notte"} -->
-<div class="wp-block-button is-style-notte"><a class="wp-block-button__link wp-element-button" href="https://forms.gle/DG6QNmxA3TeBzfig8">Compila il questionario</a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
+<!-- wp:mia/candidature /--></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"40.4%"} -->
-<div class="wp-block-column" style="flex-basis:40.4%"></div>
+<div class="wp-block-column" style="flex-basis:40.4%"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Iscriviti alla newsletter</h3>
+<!-- /wp:heading -->
+
+<!-- wp:mailchimp-for-wp/form /--></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></section>
 <!-- /wp:group -->

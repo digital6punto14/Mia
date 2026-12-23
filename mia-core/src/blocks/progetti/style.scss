@@ -1,0 +1,20 @@
+.mia-progetti { margin: 0; padding: 0; list-style: none; }
+.mia-progetti a { display: block; color: inherit; text-decoration: none; }
+.mia-progetti :is(h3, p) { margin: 0; }
+.mia-progetti a:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.mia-progetti.is-righe a { display: grid; grid-template-columns: 150px 4fr 5fr; gap: 12px clamp(20px, 3vw, 50px); align-items: center; padding: 20px 0; border-top: 1px solid var(--mia-linea, currentColor); }
+.mia-progetti.is-righe img { width: 150px; height: 150px; object-fit: cover; }
+.mia-progetti.is-righe p { max-width: 36em; }
+.mia-progetti.is-righe .senza-foto h3 { grid-column: 2; }
+.mia-progetti.is-griglia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--wp--preset--spacing--molto-grande, 80px); }
+.mia-progetti.is-griglia img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.08; object-fit: cover; clip-path: var(--mia-casa); transition: clip-path .7s var(--wp--custom--curva, ease); }
+.mia-progetti.is-griglia a:hover img { clip-path: var(--mia-casa-aperta); }
+.mia-progetti.is-griglia h3 { margin: 22px 0 12px; font-size: var(--wp--preset--font-size--titolo-medio); line-height: 1; letter-spacing: -.03em; }
+@media (max-width: 860px) {
+	.mia-progetti.is-righe a { grid-template-columns: 92px minmax(0, 1fr); align-items: start; }
+	.mia-progetti.is-righe img { width: 92px; height: 92px; }
+	.mia-progetti.is-righe h3 { align-self: center; }
+	.mia-progetti.is-righe p { grid-column: 1 / -1; }
+	.mia-progetti.is-righe .senza-foto h3 { grid-column: 1 / -1; }
+	.mia-progetti.is-griglia { grid-template-columns: minmax(0, 1fr); gap: 56px; }
+}

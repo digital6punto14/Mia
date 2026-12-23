@@ -1,0 +1,1 @@
+document.querySelectorAll(".mia-attivita").forEach(t=>{const e=[...t.querySelectorAll(".mia-voce")],a=[...t.querySelectorAll(".mia-attivita__foto > span")];e.forEach((t,o)=>t.addEventListener("toggle",()=>{t.open&&(e.forEach(e=>{e!==t&&(e.open=!1)}),a[o]?.firstChild&&a.forEach((t,e)=>t.classList.toggle("is-attiva",o===e)))}))});

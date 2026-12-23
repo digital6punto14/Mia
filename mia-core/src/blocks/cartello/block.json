@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/cartello",
+	"title": "Cartello delle serate",
+	"category": "mia",
+	"icon": "megaphone",
+	"description": "Il cartello di cartone con le uscite serali scritte in Impostazioni sito.",
+	"textdomain": "mia-core",
+	"attributes": {
+		"punti": {
+			"type": "boolean",
+			"default": true
+		},
+		"secondi": {
+			"type": "number",
+			"default": 3.8
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"file:./style-index.css"
+	],
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,53 @@
+/* --h: 0 = foto a tutto schermo, 1 = foto dentro la sagoma della casa. */
+@property --h { syntax: "<number>"; inherits: true; initial-value: 0; }
+
+.mia-apertura { --mia-fuoco: var(--wp--preset--color--lampione); --mia-chiave: var(--wp--preset--color--lampione); height: 100vh; height: 100svh; color: var(--wp--preset--color--luna, #fff); }
+/* Il tratto di scorrimento che riporta alla casa serve solo con JavaScript. */
+.mia-apertura.is-lunga { height: 230vh; height: 230svh; }
+.mia-apertura__scena { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; background: linear-gradient(color-mix(in srgb, var(--wp--preset--color--notte) 36%, var(--wp--preset--color--notte-fonda)), var(--wp--preset--color--notte) 45%, var(--wp--preset--color--notte-chiara)); }
+.mia-apertura__scena.is-chiusa { --h: 1; }
+.mia-apertura__scena.is-aperta { --h: 0; transition: --h 1.9s cubic-bezier(.75, 0, .15, 1); }
+.mia-apertura__scena.is-viva { --h: var(--s, 0); transition: none; }
+.mia-apertura__casa { --l: 32%; position: absolute; inset: 0; clip-path: polygon(50% calc(var(--h) * 15%), calc(100% - var(--h) * var(--l)) calc(var(--h) * 40%), calc(100% - var(--h) * var(--l)) calc(100% - var(--h) * 7%), calc(var(--h) * var(--l)) calc(100% - var(--h) * 7%), calc(var(--h) * var(--l)) calc(var(--h) * 40%)); }
+.mia-apertura__film { position: absolute; inset: 0; overflow: hidden; background: #17120e; transform: scale(calc(1 - var(--h) * .18)); }
+.mia-apertura__foto { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+/* Il 16% in basso del video resta fuori campo: lì ci sono i sottotitoli impressi. */
+.mia-apertura__lettore { position: absolute; left: 50%; top: 100%; width: max(118vw, 217vh); height: max(66.4vw, 122vh); transform: translate(-50%, -84%); opacity: 0; transition: opacity 1.4s; pointer-events: none; }
+.mia-apertura__lettore.is-visibile { opacity: 1; }
+.mia-apertura__lettore iframe { width: 100%; height: 100%; border: 0; }
+.mia-apertura__velo { position: absolute; inset: 0; opacity: calc(1 - var(--h)); background: var(--wp--preset--gradient--velo-apertura); }
+.mia-apertura__testi { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 var(--wp--custom--margine) clamp(26px, 4vh, 46px); pointer-events: none; }
+.mia-apertura__testi > * { pointer-events: auto; }
+.mia-apertura__testi > :not(.mia-cartello) { width: 100%; box-sizing: border-box; margin: 0; opacity: calc(1 - var(--h) * 3); transform: translateY(calc(var(--h) * -70px)); }
+.mia-apertura__testi h1:not([class*="-font-size"], [style*="font-size"]) { font-size: clamp(3rem, 9.2vw, 9.6rem); }
+.mia-apertura__testi > .wp-block-group { margin-top: clamp(20px, 3.4vh, 38px); }
+.mia-apertura__testi > .wp-block-group > p { max-width: 25em; margin: 0; }
+.mia-apertura__comandi { position: absolute; right: var(--wp--custom--margine); bottom: clamp(26px, 4vh, 46px); display: grid; justify-items: end; opacity: calc(1 - var(--h) * 3); font-size: 1rem; }
+.mia-apertura__audio { padding: 8px 0; color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.mia-apertura__audio:hover { text-decoration-thickness: 3px; }
+.mia-apertura__fiducia { position: absolute; left: var(--wp--custom--margine); top: 50%; width: min-content; margin: 0; font-size: clamp(2rem, 4.8vw, 5.4rem); line-height: .98; letter-spacing: -.035em; opacity: calc(var(--h) * 4 - 3); }
+.mia-apertura__fiducia.is-seconda { left: auto; right: var(--wp--custom--margine); text-align: right; color: var(--mia-evidenza, var(--mia-chiave)); }
+.mia-apertura__scena:not(.is-viva) .mia-apertura__fiducia { visibility: hidden; }
+.mia-apertura__cinema { width: min(1100px, 94vw); max-width: none; margin: auto; padding: 0; border: 0; background: none; color: var(--wp--preset--color--luna, #fff); }
+.mia-apertura__cinema::backdrop { background: rgb(9 13 32 / .94); }
+.mia-apertura__cinema button { margin-bottom: 12px; cursor: pointer; }
+.mia-apertura__cinema iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+
+@media (max-width: 1080px) { .mia-apertura__testi { padding-bottom: 92px; } }
+@media (max-width: 860px) {
+	.mia-apertura__casa { --l: 12%; clip-path: polygon(50% calc(var(--h) * 30%), calc(100% - var(--h) * var(--l)) calc(var(--h) * 46%), calc(100% - var(--h) * var(--l)) calc(100% - var(--h) * 12%), calc(var(--h) * var(--l)) calc(100% - var(--h) * 12%), calc(var(--h) * var(--l)) calc(var(--h) * 46%)); }
+	.mia-apertura__fiducia { top: 12%; width: auto; font-size: 2.7rem; }
+	.mia-apertura__fiducia.is-seconda { top: calc(12% + 2.8rem); right: auto; left: var(--wp--custom--margine); text-align: left; }
+	.mia-apertura__comandi { top: 118px; right: auto; bottom: auto; left: var(--wp--custom--margine); justify-items: start; }
+	.mia-apertura__testi > .wp-block-group { gap: 18px !important; }
+	.mia-apertura__testi > .wp-block-group > p { max-width: 19em; }
+	.mia-apertura__testi .wp-block-button__link { padding-inline: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .mia-apertura.is-lunga { height: 100vh; height: 100svh; } }
+
+/* Nell'editor la schermata ha un'altezza fissa e si scrive direttamente sulla foto. */
+.mia-apertura.is-editor { height: auto; }
+.mia-apertura.is-editor .mia-apertura__scena { position: relative; height: auto; min-height: 640px; display: flex; align-items: flex-end; }
+.mia-apertura.is-editor .mia-apertura__testi { position: relative; width: 100%; min-height: 640px; box-sizing: border-box; pointer-events: auto; }
+.mia-apertura.is-editor .mia-apertura__frasi { padding: 20px var(--wp--custom--margine); background: var(--wp--preset--color--notte); }
+.mia-apertura.is-editor .mia-apertura__frasi p + p { font-size: 1.6rem; }

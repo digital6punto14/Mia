@@ -34,33 +34,7 @@ defined( 'ABSPATH' ) || exit;
 <!-- /wp:buttons -->
 
 <!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|grande"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--grande)"><!-- wp:query {"query":{"inherit":true},"layout":{"type":"default"}} -->
-<div class="wp-block-query"><!-- wp:post-template {"style":{"spacing":{"blockGap":"0"}}} -->
-<!-- wp:group {"className":"is-style-riga","layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-riga"><!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group"><!-- wp:post-date {"metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"date"}}}}} /-->
-
-<!-- wp:post-title {"isLink":true} /--></div>
-<!-- /wp:group -->
-
-<!-- wp:post-featured-image {"sizeSlug":"large"} /--></div>
-<!-- /wp:group -->
-<!-- /wp:post-template -->
-
-<!-- wp:query-pagination {"style":{"spacing":{"margin":{"top":"var:preset|spacing|grande"}}},"layout":{"type":"flex","justifyContent":"space-between"}} -->
-<!-- wp:query-pagination-previous {"label":"Pagina precedente"} /-->
-
-<!-- wp:query-pagination-numbers /-->
-
-<!-- wp:query-pagination-next {"label":"Pagina successiva"} /-->
-<!-- /wp:query-pagination -->
-
-<!-- wp:query-no-results -->
-<!-- wp:paragraph -->
-<p>Non c’è ancora nulla in questa categoria.</p>
-<!-- /wp:paragraph -->
-<!-- /wp:query-no-results --></div>
-<!-- /wp:query --></div>
+<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--grande)"><!-- wp:mia/notizie {"formato":"anni","eredita":true,"vuoto":"Non c’è ancora nulla in questa categoria."} /--></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></main>
 <!-- /wp:group -->

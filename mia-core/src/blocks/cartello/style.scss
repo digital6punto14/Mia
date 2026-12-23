@@ -1,0 +1,21 @@
+.mia-cartello { width: clamp(200px, 19vw, 290px); color: var(--wp--preset--color--inchiostro, #2b1a0c); transform-origin: 50% 0; transform: rotate(var(--a, 0deg)); filter: drop-shadow(0 22px 22px rgb(0 0 0 / .42)); }
+.mia-cartello__gira { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: center; }
+button.mia-cartello__gira { cursor: pointer; }
+.mia-cartello__spago { display: block; width: 100%; height: clamp(150px, 23vh, 230px); }
+.mia-cartello__spago path { fill: none; stroke: #e9dcc6; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.mia-cartello__cartone { position: relative; display: block; margin-top: -24px; padding: 50px 18px 24px; background: radial-gradient(circle at 9.3% 22px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), radial-gradient(circle at 90.7% 22px, #19110b 6.5px, rgb(90 58 28 / .45) 7px 9px, transparent 9.5px), var(--wp--preset--color--cartone, #c1925c) url("../../../assets/img/cartone.webp") center / 520px; clip-path: var(--mia-taglio); }
+.mia-cartello b { display: block; font-size: clamp(1.5rem, 2.15vw, 2.15rem); font-weight: 900; line-height: 1; letter-spacing: -.03em; white-space: nowrap; }
+.mia-cartello__zona { display: block; margin-top: 8px; font-size: clamp(1.1rem, 1.4vw, 1.4rem); font-weight: 500; line-height: 1.1; }
+.mia-cartello__punti { display: flex; justify-content: center; gap: 8px; margin-top: 16px; }
+.mia-cartello__punti i { box-sizing: border-box; width: 9px; height: 9px; border: 1.5px solid currentColor; border-radius: 50%; }
+.mia-cartello__punti i.is-acceso { background: currentColor; }
+
+/* Nell'apertura pende dal bordo in alto a destra e sale via quando si torna alla casa. */
+.mia-apertura .mia-cartello { position: absolute; z-index: 5; top: -34px; right: clamp(20px, 7vw, 120px); margin: 0; transform: translateY(calc(var(--h) * -130%)) rotate(var(--a, 0deg)); }
+@media (max-width: 860px) {
+	.mia-cartello { width: 176px; }
+	.mia-cartello__spago { height: 104px; }
+	.mia-cartello__cartone { padding: 42px 10px 18px; }
+	.mia-cartello b { font-size: 1.4rem; }
+	.mia-apertura .mia-cartello { top: -20px; right: 14px; }
+}

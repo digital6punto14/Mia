@@ -1,0 +1,11 @@
+/* Contenuto vicino, con la foto nella sagoma della casa. */
+.wp-block-post-navigation-link.is-style-con-foto { width: 100%; padding-top: 26px; border-top: 1.5px solid currentColor; }
+.wp-block-post-navigation-link.is-style-con-foto > a { display: grid; grid-template-columns: minmax(0, 1fr) clamp(170px, 24vw, 380px); gap: 0 clamp(20px, 5vw, 90px); text-decoration: none; }
+.is-style-con-foto :is(.post-navigation-link__label, .post-navigation-link__title) { grid-column: 1; }
+.is-style-con-foto .post-navigation-link__title { align-self: end; font-size: clamp(2rem, 5.6vw, 6rem); line-height: .96; letter-spacing: -.035em; text-wrap: balance; }
+.is-style-con-foto img { grid-area: 1 / 2 / 3 / 3; width: 100%; height: auto; aspect-ratio: 1 / 1.04; object-fit: cover; clip-path: var(--mia-casa); transition: clip-path .7s var(--wp--custom--curva, ease); }
+.is-style-con-foto a:hover img { clip-path: var(--mia-casa-aperta); }
+@media (max-width: 860px) {
+  .wp-block-post-navigation-link.is-style-con-foto > a { grid-template-columns: minmax(0, 1fr); }
+  .is-style-con-foto img { grid-area: auto; order: -1; max-width: 220px; margin-bottom: 20px; }
+}

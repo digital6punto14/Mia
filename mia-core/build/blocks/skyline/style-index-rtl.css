@@ -1,0 +1,1 @@
+.mia-skyline svg{display:block;height:max(200px,22.9vw);width:100%}.mia-skyline rect{fill:#18203f;transition:fill .7s}.mia-skyline rect.is-nascosta{fill:#0000}.mia-skyline rect.is-accesa{fill:var(--mia-evidenza,var(--wp--preset--color--lampione,#ffc978))}

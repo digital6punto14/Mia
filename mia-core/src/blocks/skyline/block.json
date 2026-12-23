@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/skyline",
+	"title": "Milano di notte",
+	"category": "mia",
+	"icon": "building",
+	"description": "Lo skyline con le finestre che si accendono.",
+	"textdomain": "mia-core",
+	"attributes": {
+		"align": {
+			"type": "string",
+			"default": "full"
+		},
+		"accese": {
+			"type": "number",
+			"default": 34
+		}
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"align": [
+			"full"
+		]
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"file:./style-index.css"
+	],
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,7 @@
+/* Ingresso di titoli e testi. Senza JavaScript o con movimento ridotto sono sempre visibili. */
+[data-mia-anim] { transition: opacity var(--mia-durata, 900ms) ease var(--mia-ritardo, 0ms), transform var(--mia-durata, 900ms) var(--wp--custom--curva, ease) var(--mia-ritardo, 0ms); }
+.mia-anim-pronto [data-mia-anim]:not(.is-entrato) { opacity: 0; transition-duration: 0s; transition-delay: 0s; }
+.mia-anim-pronto [data-mia-anim="dal-basso"]:not(.is-entrato) { transform: translateY(18px); }
+.mia-fermo [data-mia-anim] { opacity: 1 !important; transform: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { [data-mia-anim] { opacity: 1 !important; transform: none !important; } }
+@media print { [data-mia-anim] { opacity: 1 !important; transform: none !important; } }

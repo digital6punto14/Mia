@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mia/attivita",
+	"title": "Attività",
+	"category": "mia",
+	"icon": "list-view",
+	"description": "Voci che si aprono, con una foto per ognuna.",
+	"textdomain": "mia-core",
+	"allowedBlocks": [
+		"mia/voce"
+	],
+	"attributes": {},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": [
+		"file:./style-index.css"
+	],
+	"viewScriptModule": "file:./view.js",
+	"render": "file:./render.php"
+}
