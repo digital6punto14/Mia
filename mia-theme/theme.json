@@ -169,7 +169,7 @@
         {
           "slug": "molto-grande",
           "name": "Molto grande",
-          "size": "80px"
+          "size": "clamp(56px,8vw,130px)"
         },
         {
           "slug": "sezione",

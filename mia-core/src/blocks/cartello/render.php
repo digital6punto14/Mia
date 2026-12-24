@@ -18,6 +18,7 @@ if ( ! $mia_sere ) {
 	echo Plugin::vuoto( __( 'Nessuna uscita serale: scrivile in Impostazioni sito.', 'mia-core' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 	return;
 }
+// Il nome comincia con la scritta visibile: chi usa i comandi vocali dice quello che legge.
 $mia_elenco = implode( ', ', array_map( static fn( $s ) => mb_strtolower( $s['nome'] ) . ' ' . $s['zona'], $mia_sere ) );
 $mia_piu    = count( $mia_sere ) > 1;
 /* translators: %s: elenco di giorni e zone. */
@@ -34,7 +35,7 @@ $mia_wrapper = get_block_wrapper_attributes(
 );
 ?>
 <div <?php echo $mia_wrapper; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>>
-	<<?php echo tag_escape( $mia_tag ); ?> class="mia-cartello__gira"<?php echo $mia_piu ? ' type="button"' : ' role="img"'; ?> aria-label="<?php echo esc_attr( $mia_nome ); ?>">
+	<<?php echo tag_escape( $mia_tag ); ?> class="mia-cartello__gira"<?php echo $mia_piu ? ' type="button"' : ' role="img"'; ?> aria-label="<?php echo esc_attr( $mia_sere[0]['nome'] . ' ' . __( 'sera', 'mia-core' ) . ' ' . $mia_sere[0]['zona'] . '. ' . $mia_nome ); ?>">
 		<svg class="mia-cartello__spago" viewBox="0 0 280 200" preserveAspectRatio="none" aria-hidden="true"><path d="M140 0 26 200M140 0 254 200"/></svg>
 		<span class="mia-cartello__cartone" aria-hidden="true">
 			<b><?php echo esc_html( $mia_sere[0]['nome'] . ' ' . __( 'sera', 'mia-core' ) ); ?></b>

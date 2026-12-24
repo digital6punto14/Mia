@@ -9,3 +9,6 @@
 .wp-block-image.is-style-appesa figcaption { color: var(--wp--preset--color--inchiostro); }
 @media (max-width: 860px) { .wp-block-image.is-style-appesa { width: min(88%, 360px); } }
 .wp-block-image.is-style-skyline img { display: block; width: 100%; height: max(200px, 22.9vw); object-fit: cover; object-position: 50% 100%; }
+/* Foto a tutta larghezza: si tiene la parte alta; su telefono e tablet sono più alte. */
+.wp-block-image.alignfull img { object-position: 50% 0; }
+@media (max-width: 860px) { .wp-block-image.alignfull:not(.is-style-skyline) img[style*="aspect-ratio:2"] { aspect-ratio: 4 / 3 !important; } }

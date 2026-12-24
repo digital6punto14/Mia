@@ -18,6 +18,8 @@ final class Consenso {
 	 * Aggancia gli hook.
 	 */
 	public static function avvia(): void {
+		add_action( 'init', array( self::class, 'senza_emoji_esterne' ) );
+		add_action( 'wp_enqueue_scripts', array( self::class, 'senza_attesa' ), 100 );
 		add_filter( 'script_loader_tag', array( self::class, 'ferma' ), 20, 3 );
 	}
 
@@ -42,5 +44,24 @@ final class Consenso {
 			}
 		}
 		return $html->get_updated_html();
+	}
+
+	/**
+	 * Le emoji restano quelle del dispositivo: WordPress altrimenti le scarica da s.w.org prima del consenso.
+	 */
+	public static function senza_emoji_esterne(): void {
+		remove_action( 'wp_head', 'print_emoji_detection_script', 7 );
+		remove_action( 'wp_enqueue_scripts', 'wp_enqueue_emoji_styles' );
+		remove_action( 'wp_print_styles', 'print_emoji_styles' );
+		add_filter( 'emoji_svg_url', '__return_false' );
+	}
+
+	/**
+	 * Lo script dell'avviso dei cookie non blocca la comparsa della pagina.
+	 */
+	public static function senza_attesa(): void {
+		if ( wp_script_is( 'cookie-notice-front' ) ) {
+			wp_script_add_data( 'cookie-notice-front', 'strategy', 'defer' );
+		}
 	}
 }

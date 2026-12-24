@@ -27,3 +27,5 @@ a { text-decoration-thickness: 1px; text-underline-offset: .2em; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+/* Al tocco i pulsanti rispondono già da soli: niente lampo azzurro del browser. */
+html { -webkit-tap-highlight-color: transparent; }

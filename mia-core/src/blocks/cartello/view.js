@@ -6,6 +6,7 @@ document.querySelectorAll( '.mia-cartello[data-sere]' ).forEach( ( cartello ) =>
 	const gira = cartello.querySelector( '.mia-cartello__gira' );
 	const nome = cartello.querySelector( 'b' );
 	const zona = cartello.querySelector( '.mia-cartello__zona' );
+	const elenco = gira.getAttribute( 'aria-label' ).replace( /^.*?\. /, '' );
 	const punti = [ ...cartello.querySelectorAll( '.mia-cartello__punti i' ) ];
 	const scena = cartello.closest( '.mia-apertura__scena' );
 	// 1 = lunedì, 7 = domenica, sull'ora di Milano.
@@ -17,6 +18,7 @@ document.querySelectorAll( '.mia-cartello[data-sere]' ).forEach( ( cartello ) =>
 		const s = sere[ sera ];
 		nome.textContent = s.giorno === oggi ? 'Stasera' : `${ s.nome } sera`;
 		zona.textContent = s.zona;
+		gira.setAttribute( 'aria-label', `${ nome.textContent } ${ s.zona }. ${ elenco }` );
 		punti.forEach( ( p, i ) => p.classList.toggle( 'is-acceso', i === sera ) );
 	};
 	const giro = ( da, a, duration, easing ) =>

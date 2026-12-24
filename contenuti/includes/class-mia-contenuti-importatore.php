@@ -403,6 +403,7 @@ final class Mia_Contenuti_Importatore {
 		}
 		$this->cookie();
 		$this->newsletter();
+		$this->duplicazione();
 		$this->esempi();
 	}
 
@@ -477,6 +478,14 @@ final class Mia_Contenuti_Importatore {
 		if ( ! get_option( 'mc4wp_default_form_id' ) ) {
 			update_option( 'mc4wp_default_form_id', (int) $moduli[0] );
 		}
+	}
+
+	/**
+	 * «Duplica» anche per progetti e sostenitori. Le scelte già fatte restano.
+	 */
+	private function duplicazione(): void {
+		$tipi = (array) get_option( 'duplicate_post_types_enabled', array( 'post', 'page' ) );
+		update_option( 'duplicate_post_types_enabled', array_values( array_unique( array_merge( $tipi, array( 'portfolio', 'mia_sostenitore' ) ) ) ) );
 	}
 
 	/**

@@ -41,7 +41,19 @@ defined( 'ABSPATH' ) || exit;
 
 <!-- wp:group {"style":{"spacing":{"margin":{"top":"var:preset|spacing|grande"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--grande)"><!-- wp:mia/notizie {"formato":"anni","eredita":true} /--></div>
-<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:columns {"style":{"spacing":{"margin":{"top":"var:preset|spacing|molto-grande"}}}} -->
+<div class="wp-block-columns" style="margin-top:var(--wp--preset--spacing--molto-grande)"><!-- wp:column {"width":"54.3%"} -->
+<div class="wp-block-column" style="flex-basis:54.3%"><!-- wp:heading -->
+<h2 class="wp-block-heading">Iscriviti alla newsletter</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"width":"40.4%"} -->
+<div class="wp-block-column" style="flex-basis:40.4%"><!-- wp:mailchimp-for-wp/form /--></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
 <!-- /wp:group --></main>
 <!-- /wp:group -->
 
